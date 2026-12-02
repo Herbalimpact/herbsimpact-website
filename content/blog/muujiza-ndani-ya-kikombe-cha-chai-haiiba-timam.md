@@ -1,7 +1,7 @@
 ---
 title: "Muujiza Ndani ya Kikombe cha Chai"
 seo_title: "Chai ya Haiiba Timam: Muujiza Kikombeni"
-category: CHAI YA MIMEATIBA
+category: CHAI YA MIMEA TIBA
 read_time: DAKIKA 6 ZA KUSOMA
 cover_image: /assets/uploads/miracle-in-a-tea-cup-sw.jpg
 cover_image_alt: Kifurushi cha Chai ya Haiiba Timam na kikombe cha chai ya mimea tiba kinachofuka moshi, Herbal Impact Dar es Salaam
