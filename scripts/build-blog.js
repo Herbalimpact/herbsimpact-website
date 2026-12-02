@@ -83,6 +83,8 @@ const OUTPUT_MAP = {
   'jinsi-ya-kushusha-presha-kwa-njia-asilia-mbinu-7-zilizothibitishwa.md': 'blog-29-sw.html',
   'they-secretly-planned-her-funeral-diabetes-haiiba-timam-tea.md': 'blog-30.html',
   'walipanga-maziko-yake-kwa-siri-kisukari-chai-ya-haiiba-timam.md': 'blog-30-sw.html',
+  'stomach-gas-not-chewing-food-properly-a-major-cause.md': 'blog-31.html',
+  'kutotafuna-chakula-vizuri-chanzo-kikubwa-cha-gesi-tumboni.md': 'blog-31-sw.html',
 };
 
 // Hand-curated "related articles" links, grouped by topic and language, so
@@ -150,6 +152,8 @@ const RELATED_POSTS = {
   'blog-29-sw.html': ['blog-25-sw.html', 'blog-28-sw.html'],
   'blog-30.html': ['blog-17.html', 'blog-26.html'],
   'blog-30-sw.html': ['blog-17-sw.html', 'blog-26-sw.html'],
+  'blog-31.html': ['blog-21.html', 'blog-10.html'],
+  'blog-31-sw.html': ['blog-21-sw.html', 'blog-10-sw.html'],
 };
 
 // The health disclaimer and the language-switch link text are the same on
