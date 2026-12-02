@@ -70,6 +70,7 @@ const BLOG_INDEX_POSTS = {
  'causes-of-non-communicable-diseases-who-risk-factors-and-stress.md': 'blog-23.html',
  'how-to-lower-blood-pressure-naturally-7-proven-ways.md': 'blog-29.html',
  'they-secretly-planned-her-funeral-diabetes-haiiba-timam-tea.md': 'blog-30.html',
+ 'weak-erections-in-young-men-the-warning-sign-and-what-really-helps.md': 'blog-31.html',
 };
 
 function parseFrontMatter(raw) {
