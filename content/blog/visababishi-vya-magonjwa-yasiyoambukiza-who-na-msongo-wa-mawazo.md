@@ -51,7 +51,7 @@ Kuchukua hatua za makusudi kujenga uelewa ndiyo salama yetu. Ni muhimu kuhudhuri
 
 **Msongo wa mawazo unachangiaje magonjwa yasiyoambukiza?** Msongo wa muda mrefu unaweza kupandisha shinikizo la damu na mara nyingi huleta usingizi duni, ulaji mbaya, uvutaji sigara au unywaji pombe, mambo yanayoongeza hatari ya magonjwa ya moyo na kisukari. Kujifunza kudhibiti msongo ni sehemu ya kujikinga.
 
-**Ni lini nimwone daktari?** Mwone daktari ukiwa na maumivu ya kifua, kushindwa kupumua vizuri, kiu na kukojoa mara kwa mara, kupungua uzito bila sababu au dalili yoyote inayodumu. Kama tayari unatumia dawa za ugonjwa usioambukiza, endelea nazo; wajawazito, wanaonyonyesha na watoto washauriane na mtaalamu kabla ya kutumia dawa za mimeatiba.
+**Ni lini nimwone daktari?** Mwone daktari ukiwa na maumivu ya kifua, kushindwa kupumua vizuri, kiu na kukojoa mara kwa mara, kupungua uzito bila sababu au dalili yoyote inayodumu. Kama tayari unatumia dawa za ugonjwa usioambukiza, endelea nazo; wajawazito, wanaonyonyesha na watoto washauriane na mtaalamu kabla ya kutumia dawa za mimea tiba.
 
 ## Jifunze Mbinu za Kukabiliana na Msongo
 

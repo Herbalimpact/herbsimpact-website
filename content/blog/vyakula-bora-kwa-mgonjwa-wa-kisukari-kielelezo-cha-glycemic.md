@@ -69,7 +69,7 @@ Bei yake ni **TZS 20,000 (US$7.55)**. Kinapatikana kwa Kiswahili na pia kwa Kiin
 
 **[Pata Mwongozo wa Lishe kwa Mwenye Kisukari kupitia Payhip](https://payhip.com/b/0Htq5)** au **[kupitia Gumroad](https://wellbiz8.gumroad.com/l/mwongozo-wa-lishe-kisukari)**
 
-Pamoja na lishe bora na huduma ya daktari, baadhi ya wateja wetu pia hutumia **Haiiba GlucoMaster Extra**, dawa ya mimeatiba kutoka Herbal Impact. Uliza kuhusu dawa hii, na mjulishe daktari wako kuhusu dawa yoyote ya mimeatiba unayotumia.
+Pamoja na lishe bora na huduma ya daktari, baadhi ya wateja wetu pia hutumia **Haiiba GlucoMaster Extra**, dawa ya mimea tiba kutoka Herbal Impact. Uliza kuhusu dawa hii, na mjulishe daktari wako kuhusu dawa yoyote ya mimea tiba unayotumia.
 
 ## Maswali Yanayoulizwa Mara kwa Mara
 
@@ -87,4 +87,4 @@ Kwa maelezo zaidi au ushauri, piga simu au WhatsApp **0754 281 131** / **0655 28
 
 *Vyanzo: Atkinson, Foster-Powell na Brand-Miller, International tables of glycemic index and glycemic load values: 2008 (Diabetes Care); Ebere, Imungi na Kimani, Glycemic index values of traditional Kenyan foods (African Health Sciences, 2021); Henry na wenzake, A glycaemic index compendium of non-Western foods (Nutrition & Diabetes, 2021); American Diabetes Association, Diabetes Plate Method.*
 
-*Herbal Impact imesajiliwa na Baraza la Tiba Asili na Tiba Mbadala la Tanzania. Kama uko kwenye matibabu ya hospitali, endelea nayo na mjulishe daktari wako kuhusu dawa yoyote ya mimeatiba unayotumia.*
+*Herbal Impact imesajiliwa na Baraza la Tiba Asili na Tiba Mbadala la Tanzania. Kama uko kwenye matibabu ya hospitali, endelea nayo na mjulishe daktari wako kuhusu dawa yoyote ya mimea tiba unayotumia.*

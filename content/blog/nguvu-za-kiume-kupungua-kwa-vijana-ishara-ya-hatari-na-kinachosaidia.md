@@ -60,7 +60,7 @@ Hapa kliniki nawapa wateja wangu juisi nzito ya asubuhi, inayotengenezwa kwa tik
 
 ## Usingizi, Kitambi na Mazoezi
 
-Haya matatu yana nguvu kuliko chakula chochote au mimeatiba yoyote.
+Haya matatu yana nguvu kuliko chakula chochote au mimea tiba yoyote.
 
 1. **Lala saa 7 hadi 9 kila usiku.** Homoni ya kiume hutengenezwa kwa wingi ukiwa umelala. Vijana waliolala chini ya saa 5 kwa wiki moja tu, homoni yao ilishuka kwa kiwango sawa na mtu aliyezeeka miaka 10 hadi 15.
 2. **Punguza kitambi.** Kiuno kikizidi sentimita 94 (karibu inchi 37), ni dalili ya hatari. Kitambi kinashusha homoni na kupandisha sukari na presha.
@@ -84,7 +84,7 @@ Ili kukusaidia hatua kwa hatua, nimeandika kitabu **Testosterone na Nguvu za Kiu
 - **Vyakula vya kula**, kwa kutumia vyakula tunavyovipata kila siku
 - **Juisi ya Nguvu ya Herbal Impact**: vipimo kamili na kazi ya kila kiungo
 - Usingizi, uzito, mazoezi na **tabia zinazomaliza nguvu**
-- Ukweli kuhusu **mimeatiba na virutubisho**: vipi vinasaidia na vipi havisaidii
+- Ukweli kuhusu **mimea tiba na virutubisho**: vipi vinasaidia na vipi havisaidii
 - **Wakati gani umwone daktari** na vipimo vya kuomba
 - **Mpango wa Siku 30** wenye orodha ya kufuata kila siku
 

@@ -62,11 +62,11 @@ Rosemary ni mmea wenye harufu nzuri na majani kama sindano, hupandwa mara nyingi
 
 - **Pika na rosemary:** Ongeza rosemary mbichi au mkavu kwenye mboga za kuchoma, viazi, kuku, samaki, au mikunde.
 - **Harufu kwa umakini:** Weka tawi dogo karibu na meza yako ya kazi; sugua majani kwa upole na vuta harufu wakati umechoka au huna umakini.
-- **Mafuta ya mimeatiba kwa nywele au masaji:** Loweka rosemary kwenye mafuta ya kubeba na tumia kwa ngozi ya kichwa au masaji ya mwili kwa upole, baada ya kujaribu kwenye sehemu ndogo ya ngozi kwanza.
+- **Mafuta ya mimea tiba kwa nywele au masaji:** Loweka rosemary kwenye mafuta ya kubeba na tumia kwa ngozi ya kichwa au masaji ya mwili kwa upole, baada ya kujaribu kwenye sehemu ndogo ya ngozi kwanza.
 
 ## 4. Mdalasini: Kiungo cha Joto kwa Msaada wa Kimetaboliki na Mmeng'enyo
 
-Mdalasini ni kiungo maarufu duniani kote, hutumika kwenye vyakula vitamu na vya kachumbari. Ina ladha tamu, ya joto na historia ndefu ya matumizi katika kupikia na mazoezi ya jadi ya mimeatiba.
+Mdalasini ni kiungo maarufu duniani kote, hutumika kwenye vyakula vitamu na vya kachumbari. Ina ladha tamu, ya joto na historia ndefu ya matumizi katika kupikia na mazoezi ya jadi ya mimea tiba.
 
 ### Faida kuu za kiafya
 
@@ -78,7 +78,7 @@ Mdalasini ni kiungo maarufu duniani kote, hutumika kwenye vyakula vitamu na vya 
 ### Njia rahisi za kutumia mdalasini kila siku
 
 - **Kifungua kinywa chenye viungo:** Ongeza mdalasini kwenye uji, oatmeal, granola, au mtindi.
-- **Chai ya viungo ya mimeatiba:** Changanya mdalasini na tangawizi, karafuu, na iliki kwenye chai ya mimeatiba ya nyumbani.
+- **Chai ya viungo ya mimea tiba:** Changanya mdalasini na tangawizi, karafuu, na iliki kwenye chai ya mimea tiba ya nyumbani.
 - **Smoothie na vyakula vya kuoka:** Nyunyizia mdalasini kwenye smoothie, bakuli za matunda, au vitafunwa vya nyumbani vilivyookwa.
 
 ## 5. Kitunguu Saumu: Msaada wa Kinga na Moyo wa Kila Siku
@@ -104,7 +104,7 @@ Huhitaji ratiba ngumu au mimea kumi tofauti. Hii hapa ni njia moja rahisi ya kuj
 
 - **Asubuhi:** Anza na chai ya tangawizi, ikiwa na mdalasini kama hiari, au bakuli la oats lenye joto na mdalasini.
 - **Mchana:** Kunywa maji yenye mnanaa au chai ya mnanaa baada ya chakula; tumia kitunguu saumu na rosemary kwa wingi kwenye chakula cha mchana na jioni.
-- **Jioni:** Andaa chai nyepesi ya mimeatiba yenye tangawizi, mdalasini kidogo, na mnanaa mbichi, au furahia chakula chenye ladha ya rosemary.
+- **Jioni:** Andaa chai nyepesi ya mimea tiba yenye tangawizi, mdalasini kidogo, na mnanaa mbichi, au furahia chakula chenye ladha ya rosemary.
 
 Unaweza kurekebisha ratiba hii kulingana na ladha yako, tamaduni, na muda wako. Kwa muda, tabia hizi ndogo huongezeka na kuleta mmeng'enyo bora, nguvu zaidi, na hisia kali zaidi ya utunzaji wa nafsi kila siku.
 
