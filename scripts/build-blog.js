@@ -85,6 +85,8 @@ const OUTPUT_MAP = {
   'walipanga-maziko-yake-kwa-siri-kisukari-chai-ya-haiiba-timam.md': 'blog-30-sw.html',
   'weak-erections-in-young-men-the-warning-sign-and-what-really-helps.md': 'blog-31.html',
   'nguvu-za-kiume-kupungua-kwa-vijana-ishara-ya-hatari-na-kinachosaidia.md': 'blog-31-sw.html',
+  'stomach-gas-not-chewing-food-properly-a-major-cause.md': 'blog-32.html',
+  'kutotafuna-chakula-vizuri-chanzo-kikubwa-cha-gesi-tumboni.md': 'blog-32-sw.html',
 };
 
 // Hand-curated "related articles" links, grouped by topic and language, so
@@ -154,6 +156,8 @@ const RELATED_POSTS = {
   'blog-30-sw.html': ['blog-17-sw.html', 'blog-26-sw.html'],
   'blog-31.html': ['blog-29.html', 'blog-28.html'],
   'blog-31-sw.html': ['blog-29-sw.html', 'blog-28-sw.html'],
+  'blog-32.html': ['blog-21.html', 'blog-10.html'],
+  'blog-32-sw.html': ['blog-21-sw.html', 'blog-10-sw.html'],
 };
 
 // The health disclaimer and the language-switch link text are the same on
