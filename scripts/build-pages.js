@@ -34,6 +34,9 @@ const PAGE_MAP = {
   'store.md': { template: 'store.html', output: 'store.html' },
   'tools.md': { template: 'tools.html', output: 'tools.html' },
   'videos.md': { template: 'videos.html', output: 'videos.html' },
+  // Calculator pages (calc-kit): one content file per language, shared template.
+  'bmi-calculator.md': { template: 'calculator.html', output: 'bmi-calculator.html' },
+  'bmi-calculator-sw.md': { template: 'calculator.html', output: 'bmi-calculator-sw.html' },
 };
 
 // English blog posts shown as cards on the Blog Index page, in display
@@ -102,6 +105,9 @@ function toAbsoluteUrl(imagePath) {
 // item (substituting {{field}} from that item), then substitutes any
 // remaining top-level {{field}} tokens from `data`.
 function render(template, data) {
+  // {{{field}}} inserts trusted HTML from our own content files as-is
+  // (calculator inputs, explainer text, JSON-LD); {{field}} is escaped.
+  template = template.replace(/\{\{\{(\w+)\}\}\}/g, (m, field) => (data[field] === undefined || data[field] === null ? '' : String(data[field])));
   let out = template.replace(/\{\{#(\w+)\}\}([\s\S]*?)\{\{\/\1\}\}/g, (whole, key, inner) => {
     const list = Array.isArray(data[key]) ? data[key] : [];
     return list
@@ -120,6 +126,52 @@ function loadBlogIndexPosts() {
     const data = parseFrontMatter(raw);
         return { ...data, slug };
   });
+}
+
+function escapeAttr(value) {
+  return escapeHtml(value).replace(/"/g, '&quot;');
+}
+
+// Fills the derived fields of a calculator page (content/pages/*-calculator*.md):
+// hreflang URLs, Open Graph image, FAQ + source lists and the
+// WebApplication + FAQPage structured data.
+function buildCalculatorFields(data, output) {
+  data.other_lang_abs_url = SITE_URL + data.other_page;
+  data.en_abs_url = SITE_URL + (data.lang === 'en' ? output : data.other_page);
+  data.og_image = toAbsoluteUrl(data.og_image) || SITE_URL + 'logo.png';
+  const faqs = Array.isArray(data.faqs) ? data.faqs : [];
+  data.faqs_html = faqs
+    .map((f) => '      <details><summary>' + escapeHtml(f.q) + '</summary><p>' + escapeHtml(f.a) + '</p></details>')
+    .join('\n');
+  const sources = Array.isArray(data.sources) ? data.sources : [];
+  data.sources_html = sources
+    .map((s) => '        <li><a href="' + escapeAttr(s.url) + '" target="_blank" rel="noopener">' + escapeHtml(s.name) + '</a></li>')
+    .join('\n');
+  data.jsonld = JSON.stringify({
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebApplication',
+        name: data.app_name,
+        url: data.canonical,
+        inLanguage: data.lang,
+        applicationCategory: data.app_category,
+        operatingSystem: 'Any (web browser)',
+        isAccessibleForFree: true,
+        offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+        description: data.seo_description,
+        publisher: { '@type': 'Organization', name: 'Herbal Impact', url: SITE_URL },
+      },
+      {
+        '@type': 'FAQPage',
+        mainEntity: faqs.map((f) => ({
+          '@type': 'Question',
+          name: f.q,
+          acceptedAnswer: { '@type': 'Answer', text: f.a },
+        })),
+      },
+    ],
+  }).replace(/</g, '\\u003c');
 }
 
 let builtCount = 0;
@@ -156,7 +208,7 @@ for (const [mdFile, pageInfo] of Object.entries(PAGE_MAP)) {
   } else if (mdFile === 'store.md') {
     const firstProduct = Array.isArray(data.featured_products) ? data.featured_products[0] : null;
     data.og_image = (firstProduct && toAbsoluteUrl(firstProduct.image)) || SITE_URL + 'logo.png';
-  } else {
+  } else if (!data.calculator) {
     data.og_image = SITE_URL + 'logo.png';
   }
 
@@ -204,6 +256,7 @@ for (const [mdFile, pageInfo] of Object.entries(PAGE_MAP)) {
       }),
     });
   }
+  if (data.calculator) buildCalculatorFields(data, output);
   const templateHtml = fs.readFileSync(templatePath, 'utf8');
   const html = render(templateHtml, data);
   fs.writeFileSync(path.join(ROOT, output), html);

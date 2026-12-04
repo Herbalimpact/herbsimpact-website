@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{seo_title}}</title>
+<meta name="description" content="{{seo_description}}">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="{{canonical}}">
+<link rel="alternate" hreflang="{{lang}}" href="{{canonical}}">
+<link rel="alternate" hreflang="{{other_lang}}" href="{{other_lang_abs_url}}">
+<link rel="alternate" hreflang="x-default" href="{{en_abs_url}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Herbal Impact">
+<meta property="og:locale" content="{{og_locale}}">
+<meta property="og:title" content="{{og_title}}">
+<meta property="og:description" content="{{seo_description}}">
+<meta property="og:url" content="{{canonical}}">
+<meta property="og:image" content="{{og_image}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{og_title}}">
+<meta name="twitter:description" content="{{seo_description}}">
+<meta name="twitter:image" content="{{og_image}}">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="assets/calc/calc-kit.css">
+<style>.ck{--ck-accent:var(--green);--ck-accent-2:var(--green-dark);--ck-ink:var(--text);--ck-soft:var(--blue-light);--ck-line:var(--border);--ck-note-bg:var(--yellow-light);--ck-head:var(--font-head);--ck-body:var(--font-body);}.ck-lines li b.ck-wrap{white-space:normal;}</style>
+<script type="application/ld+json">{{{jsonld}}}</script>
+</head>
+<body>
+
+<header class="site-header">
+<div class="container nav-wrap">
+<a href="/" class="brand">
+<img src="logo.png" alt="Herbal Impact logo">
+<span>Herbal Impact<br><small>NATURE-BACKED WELLNESS</small></span>
+</a>
+<button class="menu-toggle" aria-label="Toggle menu">&#9776;</button>
+<nav class="main-nav">
+<a href="/">Home</a>
+<a href="about.html">About</a>
+<a href="store.html">Store</a>
+<a href="downloads.html">Free Downloads</a>
+<a href="blog.html">Blog</a>
+<a href="tools.html">Tools</a>
+<a href="videos.html">Videos</a>
+<a href="contact.html">Contact</a>
+</nav>
+</div>
+</header>
+
+<section class="page-hero">
+<div class="container">
+<span class="eyebrow" style="background:rgba(255,255,255,0.15);">{{eyebrow}}</span>
+<h1>{{h1}}</h1>
+<p>{{lede}}</p>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+  <!-- ===== CALCULATOR (calc-kit) ===== -->
+  <div class="ck" id="calc">
+    <div class="ck-lang"><a href="{{other_page}}" hreflang="{{other_lang}}" lang="{{other_lang}}">{{other_lang_label}}</a></div>
+
+    <form class="ck-form" id="ck-form" novalidate>
+{{{inputs}}}
+      <p class="ck-error" id="ck-error" role="alert"></p>
+      <div class="ck-btns">
+        <button class="ck-btn" type="submit">{{calc_button}}</button>
+        <button class="ck-btn ck-ghost" type="reset">{{reset_button}}</button>
+      </div>
+    </form>
+
+    <div class="ck-result" id="ck-result" aria-live="polite" hidden>
+      <h2><span id="ck-big-label">{{result_title}}</span></h2>
+      <div class="ck-big" id="ck-big"></div>
+      <ul class="ck-lines" id="ck-lines"></ul>
+      <div class="ck-btns"><a class="ck-btn ck-wa" data-ck-share href="#">{{share_label}}</a></div>
+    </div>
+
+    <!-- "Email me my results": hidden until a Brevo form URL goes in data-ck-email-action (plan row 18) -->
+    <div class="ck-email" data-ck-email data-ck-email-action="" hidden>
+      <h3>{{email_title}}</h3>
+      <form method="post" target="_blank">
+        <input type="email" name="EMAIL" placeholder="{{email_placeholder}}" autocomplete="email" required>
+        <input type="hidden" name="RESULTS" value="">
+        <button class="ck-btn" type="submit">{{email_button}}</button>
+      </form>
+      <p class="ck-email-msg" role="status"></p>
+      <small>{{email_note}}</small>
+    </div>
+
+    <div class="ck-disclaimer">{{disclaimer}}</div>
+
+    <div class="ck-product">
+{{{product}}}
+    </div>
+
+    <div class="ck-sources">
+      <span class="ck-checked" data-ck-checked="{{last_checked}}"></span>
+      <ul>
+{{{sources_html}}}
+      </ul>
+    </div>
+  </div>
+  <!-- ===== /CALCULATOR ===== -->
+</div>
+</section>
+
+<section class="section" style="padding-top:0">
+<div class="container">
+  <article class="ck-explainer">
+{{{explainer}}}
+    <h2>{{faq_title}}</h2>
+    <div class="ck-faq">
+{{{faqs_html}}}
+    </div>
+  </article>
+</div>
+</section>
+
+<footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div>
+<div class="brand" style="color:#fff;margin-bottom:12px;"><img src="logo.png" alt="Herbal Impact logo" style="height:40px"></div>
+<p class="small" style="color:#c8ddcd">Nature-backed wellness, made simple. Herbal products, recipes and free resources rooted in tradition.</p>
+</div>
+<div>
+<h4>Explore</h4>
+<ul>
+<li><a href="about.html">About</a></li>
+<li><a href="blog.html">Blog</a></li>
+<li><a href="tools.html">Tools</a></li>
+<li><a href="videos.html">Videos</a></li>
+</ul>
+</div>
+<div>
+<h4>Shop</h4>
+<ul>
+<li><a href="store.html">Store</a></li>
+<li><a href="downloads.html">Free Downloads</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4>Stay in touch</h4>
+<form data-brevo-form data-success-message="Thanks for subscribing!">
+<div class="field">
+<input type="email" name="EMAIL" placeholder="Your email" autocomplete="email" aria-label="Email address" required><input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;">
+</div>
+<button class="btn btn-primary" type="submit">Subscribe</button>
+<p class="form-message small" style="display:none;color:#fff"></p>
+</form>
+</div>
+</div>
+<div class="footer-bottom">
+&copy; 2026 Herbal Impact. All rights reserved. | Dar es Salaam, Tanzania
+</div>
+</div>
+</footer>
+
+<script src="script.js"></script>
+<script src="assets/calc/calc-kit.js"></script>
+<script src="assets/calc/{{calc_script}}"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "cdf5898eec4e4e9a82f9137cd94cbe5b"}'></script><!-- End Cloudflare Web Analytics -->
+<!-- GoatCounter visitor counter --><script data-goatcounter="https://herbsimpact.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
