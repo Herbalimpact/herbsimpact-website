@@ -6,7 +6,7 @@
     <url><loc>https://herbsimpact.com/contact.html</loc><lastmod>2026-09-09</lastmod><priority>0.8</priority></url>
     <url><loc>https://herbsimpact.com/downloads.html</loc><lastmod>2026-09-09</lastmod><priority>0.8</priority></url>
     <url><loc>https://herbsimpact.com/store.html</loc><lastmod>2026-09-09</lastmod><priority>0.8</priority></url>
-    <url><loc>https://herbsimpact.com/tools.html</loc><lastmod>2026-09-09</lastmod><priority>0.8</priority></url>
+    <url><loc>https://herbsimpact.com/tools.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
     <url><loc>https://herbsimpact.com/videos.html</loc><lastmod>2026-09-09</lastmod><priority>0.8</priority></url>
     <url><loc>https://herbsimpact.com/blog-1.html</loc><lastmod>2026-09-09</lastmod><priority>0.6</priority></url>
     <url><loc>https://herbsimpact.com/blog-1-sw.html</loc><lastmod>2026-09-09</lastmod><priority>0.6</priority></url>
@@ -70,4 +70,8 @@
     <url><loc>https://herbsimpact.com/blog-30-sw.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
     <url><loc>https://herbsimpact.com/blog-31.html</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
     <url><loc>https://herbsimpact.com/blog-31-sw.html</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
+    <url><loc>https://herbsimpact.com/bmi-calculator.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+    <url><loc>https://herbsimpact.com/bmi-calculator-sw.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+    <url><loc>https://herbsimpact.com/blog-33.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
+    <url><loc>https://herbsimpact.com/blog-33-sw.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
 </urlset>

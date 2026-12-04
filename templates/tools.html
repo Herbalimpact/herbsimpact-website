@@ -57,29 +57,8 @@
 <div class="card tool-card">
 <h3>{{bmi_title}}</h3>
 <p>{{bmi_text}}</p>
-<form id="bmi-form">
-<div class="radio-row">
-<label><input type="radio" name="bmi-unit" value="metric" checked> Metric (cm, kg)</label>
-<label><input type="radio" name="bmi-unit" value="imperial"> Imperial (in, lb)</label>
-</div>
-<div class="form-grid">
-<div class="field">
-<label for="bmi-height">Height</label>
-<input type="number" step="any" id="bmi-height" required>
-</div>
-<div class="field">
-<label for="bmi-weight">Weight</label>
-<input type="number" step="any" id="bmi-weight" required>
-</div>
-</div>
-<button type="submit" class="btn btn-primary">Calculate BMI</button>
-</form>
-<div class="result" id="bmi-result" style="display:none;"></div>
-<script>
-document.getElementById('bmi-form').addEventListener('submit', function(){
-document.getElementById('bmi-result').style.display = 'block';
-});
-</script>
+<p><a href="bmi-calculator.html" class="btn btn-primary">{{bmi_button}}</a></p>
+<p class="small"><a href="bmi-calculator-sw.html" hreflang="sw" lang="sw">{{bmi_sw_link}}</a></p>
 </div>
 
 <div class="card tool-card">

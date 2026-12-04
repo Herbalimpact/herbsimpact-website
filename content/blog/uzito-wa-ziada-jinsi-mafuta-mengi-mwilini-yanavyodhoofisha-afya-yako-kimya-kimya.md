@@ -31,7 +31,7 @@ Jambo la kutia moyo ni kwamba hauhitaji mabadiliko makubwa ili kuona faida halis
 
 ## Jua Unaposimama
 
-Hatua nzuri ya kwanza ni kuelewa Uwiano wako wa sasa wa Uzito na Urefu (BMI). Tembelea kifaa chetu cha bure cha BMI kwenye [www.herbsimpact.com](https://www.herbsimpact.com/tools) ili kuangalia hali ya uzito wa mwili wako na kupata picha wazi zaidi ya afya yako leo.
+Hatua nzuri ya kwanza ni kuelewa Uwiano wako wa sasa wa Uzito na Urefu (BMI). Tumia **[kikokotoo chetu cha bure cha BMI na uzito unaofaa](bmi-calculator-sw.html)** ili kuangalia hali ya uzito wa mwili wako na kuona uzito unaofaa kwa urefu wako. Kama una asili ya Afrika au Asia, soma pia **[kwa nini BMI "ya kawaida" inaweza kuficha hatari](blog-33-sw.html)**: kwa wengi wetu, hatari za kiafya zinaanza kwenye BMI ndogo zaidi.
 
 ## Maswali Yanayoulizwa Mara kwa Mara
 
@@ -41,7 +41,7 @@ Hatua nzuri ya kwanza ni kuelewa Uwiano wako wa sasa wa Uzito na Urefu (BMI). Te
 
 **Nianze na hatua zipi?** Tembea au fanya mazoezi angalau dakika 30 siku nyingi, kula mboga, protini isiyo na mafuta mengi na nafaka zisizokobolewa, lala saa 7 hadi 9 usiku na dhibiti msongo wa mawazo.
 
-**Nitajuaje kama uzito wangu ni sahihi?** Pima Uwiano wako wa Uzito na Urefu (BMI) kwa kifaa chetu cha bure cha BMI kwenye ukurasa wa Tools wa tovuti hii.
+**Nitajuaje kama uzito wangu ni sahihi?** Pima Uwiano wako wa Uzito na Urefu (BMI) kwa [kikokotoo chetu cha bure cha BMI](bmi-calculator-sw.html), ambacho kinakuonyesha pia uzito unaofaa kwa urefu wako.
 
 ## Kuunganisha Yote Pamoja
 

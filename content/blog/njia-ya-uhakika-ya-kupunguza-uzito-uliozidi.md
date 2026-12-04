@@ -46,7 +46,7 @@ Tunapokula vyakula vya aina yoyote tusisahau kanuni ya 80/20. Hii ni kanuni inay
 
 ## Pima BMI Yako Bure
 
-Kabla ya kuanza, fahamu uzito wako uko wapi. Tumia **[kikokotoo chetu cha BMI bure](https://herbsimpact.com/tools.html)** kupima Uwiano wa Uzito na Urefu wako (BMI) ndani ya sekunde chache. Weka urefu na uzito wako, na hesabu hufanyika kwenye kifaa chako pekee, hivyo unaweza kufuatilia maendeleo yako unapopunguza uzito.
+Kabla ya kuanza, fahamu uzito wako uko wapi. Tumia **[kikokotoo chetu cha bure cha BMI na uzito unaofaa](bmi-calculator-sw.html)** kupima Uwiano wa Uzito na Urefu wako (BMI) ndani ya sekunde chache. Weka urefu na uzito wako, na hesabu hufanyika kwenye kifaa chako pekee, hivyo unaweza kufuatilia maendeleo yako unapopunguza uzito.
 
 ## Maswali Yanayoulizwa Mara kwa Mara
 
@@ -56,7 +56,7 @@ Kabla ya kuanza, fahamu uzito wako uko wapi. Tumia **[kikokotoo chetu cha BMI bu
 
 **Kanuni ya 80/20 ni ipi?** Asilimia 80 ya chakula kwenye sahani yako iwe mchanganyiko wa mboga za aina mbalimbali, na ule nyingi kati yake zikiwa mbichi kadiri inavyowezekana.
 
-**Nitajuaje kama nahitaji kupunguza uzito?** Pima Uwiano wako wa Uzito na Urefu (BMI) kwa kifaa chetu cha bure cha BMI kwenye ukurasa wa Tools. Weka urefu na uzito wako na kitakupa jibu kwa sekunde chache.
+**Nitajuaje kama nahitaji kupunguza uzito?** Pima Uwiano wako wa Uzito na Urefu (BMI) kwa [kikokotoo chetu cha bure cha BMI](bmi-calculator-sw.html). Weka urefu na uzito wako na kitakupa jibu kwa sekunde chache.
 
 ## Unahitaji Ushauri Zaidi?
 

@@ -74,6 +74,7 @@ const BLOG_INDEX_POSTS = {
  'how-to-lower-blood-pressure-naturally-7-proven-ways.md': 'blog-29.html',
  'they-secretly-planned-her-funeral-diabetes-haiiba-timam-tea.md': 'blog-30.html',
  'weak-erections-in-young-men-the-warning-sign-and-what-really-helps.md': 'blog-31.html',
+ 'bmi-for-africans-why-a-normal-weight-can-hide-risk.md': 'blog-33.html',
 };
 
 function parseFrontMatter(raw) {

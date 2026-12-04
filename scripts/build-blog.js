@@ -85,6 +85,9 @@ const OUTPUT_MAP = {
   'walipanga-maziko-yake-kwa-siri-kisukari-chai-ya-haiiba-timam.md': 'blog-30-sw.html',
   'weak-erections-in-young-men-the-warning-sign-and-what-really-helps.md': 'blog-31.html',
   'nguvu-za-kiume-kupungua-kwa-vijana-ishara-ya-hatari-na-kinachosaidia.md': 'blog-31-sw.html',
+  // blog-32 is reserved for the stomach-gas draft (branch draft/blog-32-stomach-gas).
+  'bmi-for-africans-why-a-normal-weight-can-hide-risk.md': 'blog-33.html',
+  'bmi-kwa-waafrika-uzito-wa-kawaida-unaweza-kuficha-hatari.md': 'blog-33-sw.html',
 };
 
 // Hand-curated "related articles" links, grouped by topic and language, so
@@ -154,6 +157,8 @@ const RELATED_POSTS = {
   'blog-30-sw.html': ['blog-17-sw.html', 'blog-26-sw.html'],
   'blog-31.html': ['blog-29.html', 'blog-28.html'],
   'blog-31-sw.html': ['blog-29-sw.html', 'blog-28-sw.html'],
+  'blog-33.html': ['blog-4.html', 'blog-20.html'],
+  'blog-33-sw.html': ['blog-4-sw.html', 'blog-20-sw.html'],
 };
 
 // The health disclaimer and the language-switch link text are the same on

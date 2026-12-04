@@ -31,7 +31,7 @@ The encouraging part is that you do not need a dramatic transformation to see re
 
 ## Know Where You Stand
 
-A great first step is understanding your current Body Mass Index. Visit our free BMI tool at [www.herbsimpact.com](https://www.herbsimpact.com/tools) to check your body mass status and get a clearer picture of your health today.
+A great first step is understanding your current Body Mass Index. Use our free **[BMI and healthy weight calculator](bmi-calculator.html)** to check your body mass status and see the healthy weight range for your height. If you are of African or Asian descent, also read **[why a "normal" BMI can hide risk](blog-33.html)**: health risks start at a lower BMI for many of us.
 
 ## Frequently Asked Questions
 
@@ -41,7 +41,7 @@ A great first step is understanding your current Body Mass Index. Visit our free
 
 **What are the first steps to take?** Walk or move for at least 30 minutes most days, eat more vegetables, lean protein and whole grains, sleep 7 to 9 hours a night and manage stress.
 
-**How do I know if my weight is healthy?** Check your Body Mass Index (BMI) with our free BMI calculator on the Tools page of this website.
+**How do I know if my weight is healthy?** Check your Body Mass Index (BMI) with our free [BMI calculator](bmi-calculator.html), which also shows the healthy weight range for your height.
 
 ## Bringing It All Together
 
