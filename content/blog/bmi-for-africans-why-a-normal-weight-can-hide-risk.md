@@ -48,7 +48,7 @@ Our calculator uses the standard WHO categories, but whenever your result falls 
 
 Overweight is rising fast. A 2025 study of Tanzania's national health surveys (*PLOS ONE*) found that the share of women who are overweight or obese rose from **22% in 2010 to 32% in 2022**. In towns and cities it reached **45% of women**. Among men it was **15%** in 2022. These figures use the standard limit of 25. With the lower limit of 23, even more people would be in the at-risk group.
 
-![A BMI scale comparing standard limits with the lower limits for people of African descent](/assets/uploads/bmi-african-descent-lower-thresholds-cover.jpg "Standard BMI limits (25 and 30) compared with the lower limits advised for people of Black African background (23 and 27.5). Illustration: Herbal Impact.")
+![A BMI scale comparing standard limits with the lower limits for people of African descent](/assets/uploads/bmi-african-descent-lower-thresholds-cover.jpg "Standard BMI limits of 25 and 30 compared with the lower limits of 23 and 27.5 advised for people of Black African background. Illustration: Herbal Impact.")
 
 
 ## Your Waist Tells the Rest of the Story

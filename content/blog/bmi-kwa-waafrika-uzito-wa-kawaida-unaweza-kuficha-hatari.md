@@ -48,7 +48,7 @@ Kikokotoo chetu kinatumia makundi ya kawaida ya WHO. Lakini jibu lako likianguki
 
 Uzito uliozidi unaongezeka kwa kasi. Utafiti wa mwaka 2025 uliochambua tafiti za kitaifa za afya za Tanzania (jarida la *PLOS ONE*) uligundua kuwa idadi ya wanawake wenye uzito uliozidi au unene uliokithiri ilipanda kutoka **22% mwaka 2010 hadi 32% mwaka 2022**. Mijini ilifika **45% ya wanawake**. Kwa wanaume ilikuwa **15%** mwaka 2022. Takwimu hizi zinatumia mpaka wa kawaida wa 25. Tukitumia mpaka mdogo wa 23, watu wengi zaidi wangekuwa kwenye kundi la hatari.
 
-![Kipimo cha BMI kinacholinganisha mipaka ya kawaida na mipaka midogo kwa watu wenye asili ya Afrika](/assets/uploads/bmi-waafrika-mipaka-midogo-cover-sw.jpg "Mipaka ya kawaida ya BMI (25 na 30) ikilinganishwa na mipaka midogo inayoshauriwa kwa watu wenye asili ya Afrika (23 na 27.5). Mchoro: Herbal Impact.")
+![Kipimo cha BMI kinacholinganisha mipaka ya kawaida na mipaka midogo kwa watu wenye asili ya Afrika](/assets/uploads/bmi-waafrika-mipaka-midogo-cover-sw.jpg "Mipaka ya kawaida ya BMI ya 25 na 30 ikilinganishwa na mipaka midogo ya 23 na 27.5 inayoshauriwa kwa watu wenye asili ya Afrika. Mchoro: Herbal Impact.")
 
 
 ## Kiuno Chako Kinamalizia Habari
