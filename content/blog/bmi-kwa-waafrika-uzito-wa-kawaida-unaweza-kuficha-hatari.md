@@ -3,8 +3,8 @@ title: "Uzito Wako “wa Kawaida” Ni Salama Kweli? Kwa Nini Waafrika Wanatakiw
 seo_title: "BMI kwa Waafrika: Uzito “wa Kawaida” Unaweza Kuficha Hatari"
 category: KUDHIBITI UZITO
 read_time: DAKIKA 6 ZA KUSOMA
-cover_image: /assets/uploads/bmi-waafrika-mipaka-midogo-cover-sw.jpg
-cover_image_alt: Kipimo cha BMI kinachoonyesha mipaka ya kawaida ya 25 na 30, na mipaka midogo ya 23 na 27.5 inayoshauriwa kwa watu wenye asili ya Afrika
+cover_image: /assets/uploads/bmi-african-woman-blood-pressure-check-cover.jpg
+cover_image_alt: Mama wa Kiafrika akitabasamu huku mhudumu wa afya akimpima presha, ukumbusho kuwa BMI ni kipimo cha kwanza tu cha afya
 swahili_link: blog-33.html
 description: "BMI ya 24 inaitwa ya kawaida, lakini kwa Waafrika wengi hatari za kiafya zinaanza kwenye 23. Soma tafiti zinasema nini, na ujipime BMI yako bure."
 ---
@@ -48,6 +48,8 @@ Kikokotoo chetu kinatumia makundi ya kawaida ya WHO. Lakini jibu lako likianguki
 
 Uzito uliozidi unaongezeka kwa kasi. Utafiti wa mwaka 2025 uliochambua tafiti za kitaifa za afya za Tanzania (jarida la *PLOS ONE*) uligundua kuwa idadi ya wanawake wenye uzito uliozidi au unene uliokithiri ilipanda kutoka **22% mwaka 2010 hadi 32% mwaka 2022**. Mijini ilifika **45% ya wanawake**. Kwa wanaume ilikuwa **15%** mwaka 2022. Takwimu hizi zinatumia mpaka wa kawaida wa 25. Tukitumia mpaka mdogo wa 23, watu wengi zaidi wangekuwa kwenye kundi la hatari.
 
+![Kipimo cha BMI kinacholinganisha mipaka ya kawaida na mipaka midogo kwa watu wenye asili ya Afrika](/assets/uploads/bmi-waafrika-mipaka-midogo-cover-sw.jpg "Mipaka ya kawaida ya BMI (25 na 30) ikilinganishwa na mipaka midogo inayoshauriwa kwa watu wenye asili ya Afrika (23 na 27.5). Mchoro: Herbal Impact.")
+
 
 ## Kiuno Chako Kinamalizia Habari
 
@@ -80,6 +82,6 @@ BMI haiwezi kukuambia mafuta yamekaa wapi mwilini. Mafuta ya tumboni (central fa
 
 Kwa maelezo zaidi au ushauri, piga simu au WhatsApp **+255 754 281 131** / **+255 655 281 131**, au tutembelee **Mtaa wa Mosque, Kitumbini, Dar es Salaam** (mkabala na msikiti wa Sunni).
 
-*Vyanzo: WHO, Obesity and overweight fact sheet (Oktoba 2026); Caleyachetty R na wenzake, Ethnicity-specific BMI cutoffs for obesity based on type 2 diabetes risk in England: a population-based cohort study, The Lancet Diabetes & Endocrinology 2021;9:419–426; NICE, mwongozo NG246, Overweight and obesity management: identifying and assessing overweight, obesity and central adiposity; NHS, Obesity: diagnosis (Aprili 2026) na How to measure your waist; Lutambi AM na wenzake, Trends and geographic patterns of overweight and obesity among Tanzanian adults, 2010–2022 Demographic and Health Surveys, PLOS ONE 2025; CDC, Steps for Losing Weight.*
+*Picha ya juu: Lagos Food Bank Initiative / Pexels. Vyanzo: WHO, Obesity and overweight fact sheet (Oktoba 2026); Caleyachetty R na wenzake, Ethnicity-specific BMI cutoffs for obesity based on type 2 diabetes risk in England: a population-based cohort study, The Lancet Diabetes & Endocrinology 2021;9:419–426; NICE, mwongozo NG246, Overweight and obesity management: identifying and assessing overweight, obesity and central adiposity; NHS, Obesity: diagnosis (Aprili 2026) na How to measure your waist; Lutambi AM na wenzake, Trends and geographic patterns of overweight and obesity among Tanzanian adults, 2010–2022 Demographic and Health Surveys, PLOS ONE 2025; CDC, Steps for Losing Weight.*
 
 *Makala hii ni kwa ajili ya elimu ya jumla na si ushauri wa kitabibu. Herbal Impact imesajiliwa na Baraza la Tiba Asili na Tiba Mbadala la Tanzania. Kama uko kwenye matibabu, endelea nayo na zungumza na daktari wako kabla ya kufanya mabadiliko makubwa.*

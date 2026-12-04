@@ -3,8 +3,8 @@ title: "Is Your “Normal” Weight Really Safe? Why People of African Descent S
 seo_title: "BMI for Africans: Why a “Normal” Weight Can Hide Risk"
 category: WEIGHT MANAGEMENT
 read_time: 6 MIN READ
-cover_image: /assets/uploads/bmi-african-descent-lower-thresholds-cover.jpg
-cover_image_alt: A BMI scale showing the standard limits of 25 and 30 next to the lower limits of 23 and 27.5 advised for people of Black African background
+cover_image: /assets/uploads/bmi-african-woman-blood-pressure-check-cover.jpg
+cover_image_alt: An African woman smiling while a health worker checks her blood pressure, a reminder that BMI is only the first health check
 swahili_link: blog-33-sw.html
 description: "A BMI of 24 is called normal, yet for many Africans health risks start at 23. See the research, the lower limits doctors now use, and check your own BMI free."
 ---
@@ -48,6 +48,8 @@ Our calculator uses the standard WHO categories, but whenever your result falls 
 
 Overweight is rising fast. A 2025 study of Tanzania's national health surveys (*PLOS ONE*) found that the share of women who are overweight or obese rose from **22% in 2010 to 32% in 2022**. In towns and cities it reached **45% of women**. Among men it was **15%** in 2022. These figures use the standard limit of 25. With the lower limit of 23, even more people would be in the at-risk group.
 
+![A BMI scale comparing standard limits with the lower limits for people of African descent](/assets/uploads/bmi-african-descent-lower-thresholds-cover.jpg "Standard BMI limits (25 and 30) compared with the lower limits advised for people of Black African background (23 and 27.5). Illustration: Herbal Impact.")
+
 
 ## Your Waist Tells the Rest of the Story
 
@@ -80,6 +82,6 @@ BMI cannot tell where your fat sits. Fat around the stomach (central fat) is lin
 
 For more information or a consultation, call or WhatsApp **+255 754 281 131** / **+255 655 281 131**, or visit us at **Mosque Street, Kitumbini, Dar es Salaam**.
 
-*Sources: WHO, Obesity and overweight fact sheet (October 2026); Caleyachetty R et al., Ethnicity-specific BMI cutoffs for obesity based on type 2 diabetes risk in England: a population-based cohort study, The Lancet Diabetes & Endocrinology 2021;9:419–426; NICE guideline NG246, Overweight and obesity management: identifying and assessing overweight, obesity and central adiposity; NHS, Obesity: diagnosis (reviewed April 2026) and How to measure your waist; Lutambi AM et al., Trends and geographic patterns of overweight and obesity among Tanzanian adults, 2010–2022 Demographic and Health Surveys, PLOS ONE 2025; CDC, Steps for Losing Weight.*
+*Cover photo: Lagos Food Bank Initiative / Pexels. Sources: WHO, Obesity and overweight fact sheet (October 2026); Caleyachetty R et al., Ethnicity-specific BMI cutoffs for obesity based on type 2 diabetes risk in England: a population-based cohort study, The Lancet Diabetes & Endocrinology 2021;9:419–426; NICE guideline NG246, Overweight and obesity management: identifying and assessing overweight, obesity and central adiposity; NHS, Obesity: diagnosis (reviewed April 2026) and How to measure your waist; Lutambi AM et al., Trends and geographic patterns of overweight and obesity among Tanzanian adults, 2010–2022 Demographic and Health Surveys, PLOS ONE 2025; CDC, Steps for Losing Weight.*
 
 *This article is for general education and is not medical advice. Herbal Impact is licensed by Tanzania's Traditional and Alternative Health Practice Council. If you are on medical treatment, keep taking it and speak to your doctor before making big changes.*
