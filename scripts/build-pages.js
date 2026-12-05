@@ -75,6 +75,7 @@ const BLOG_INDEX_POSTS = {
  'they-secretly-planned-her-funeral-diabetes-haiiba-timam-tea.md': 'blog-30.html',
  'weak-erections-in-young-men-the-warning-sign-and-what-really-helps.md': 'blog-31.html',
  'bmi-for-africans-why-a-normal-weight-can-hide-risk.md': 'blog-33.html',
+ 'stomach-gas-not-chewing-food-properly-a-major-cause.md': 'blog-32.html',
 };
 
 function parseFrontMatter(raw) {
