@@ -37,7 +37,7 @@ Those plans were never needed.
 ## What can we learn?
 
 1. **Don't give up too soon.** A situation that looks hopeless today can change.
-2. **Diabetes needs close attention.** Poorly controlled diabetes weakens the immune system and slows wound healing.
+2. **Diabetes needs close attention.** Poorly controlled diabetes weakens the immune system and slows wound healing. Check your sugar regularly, and use our free [blood sugar converter](blood-sugar-converter.html) to understand what your reading means.
 3. **Natural remedies and hospital care can work together.** If you have diabetes, keep taking your prescribed medicine and going for your checkups. Never stop medication without your doctor's advice.
 
 *A note of honesty: This is one patient's experience, as told by her husband and as I remember it. Every body is different.*

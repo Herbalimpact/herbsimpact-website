@@ -37,6 +37,8 @@ const PAGE_MAP = {
   // Calculator pages (calc-kit): one content file per language, shared template.
   'bmi-calculator.md': { template: 'calculator.html', output: 'bmi-calculator.html' },
   'bmi-calculator-sw.md': { template: 'calculator.html', output: 'bmi-calculator-sw.html' },
+  'blood-sugar-converter.md': { template: 'calculator.html', output: 'blood-sugar-converter.html' },
+  'blood-sugar-converter-sw.md': { template: 'calculator.html', output: 'blood-sugar-converter-sw.html' },
 };
 
 // English blog posts shown as cards on the Blog Index page, in display

@@ -53,7 +53,7 @@ Anza hivi:
 
 ## Tahadhari Muhimu Kuhusu Dawa
 
-Ukianza kula kwa mtindo huu, sukari yako inaweza kushuka. Hilo ni jambo jema, lakini kama unatumia insulini au vidonge kama glibenclamide au gliclazide, sukari inaweza kushuka kupita kiasi. **Usiache wala usipunguze dawa za kisukari bila ushauri wa daktari.** Pima sukari mara nyingi zaidi na umruhusu daktari wako akurekebishie dozi.
+Ukianza kula kwa mtindo huu, sukari yako inaweza kushuka. Hilo ni jambo jema, lakini kama unatumia insulini au vidonge kama glibenclamide au gliclazide, sukari inaweza kushuka kupita kiasi. **Usiache wala usipunguze dawa za kisukari bila ushauri wa daktari.** Pima sukari mara nyingi zaidi na umruhusu daktari wako akurekebishie dozi. Kama mashine yako inaonyesha mmol/L lakini makala au programu (app) inatumia mg/dL, au kinyume chake, **[kibadilishaji chetu cha bure cha kipimo cha sukari](blood-sugar-converter-sw.html)** kinakubadilishia namba na kukuonyesha malengo (targets) ya kawaida.
 
 ## Pata Mwongozo Kamili: Mwongozo wa Lishe kwa Mwenye Kisukari
 

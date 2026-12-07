@@ -53,7 +53,7 @@ Simple ways to start:
 
 ## Important: Talk to Your Doctor Before Changing Medicine
 
-When you start eating this way, your blood sugar may fall. That is good news, but if you use insulin or tablets such as glibenclamide or gliclazide, it can fall too low. **Never stop or reduce diabetes medicine on your own.** Check your sugar more often and let your doctor adjust your dose.
+When you start eating this way, your blood sugar may fall. That is good news, but if you use insulin or tablets such as glibenclamide or gliclazide, it can fall too low. **Never stop or reduce diabetes medicine on your own.** Check your sugar more often and let your doctor adjust your dose. If your meter shows mmol/L but an article or app uses mg/dL (or the other way round), our free **[blood sugar converter](blood-sugar-converter.html)** changes the number for you and shows the usual target ranges.
 
 ## Get the Complete Guide: The Diabetes Food Guide
 
