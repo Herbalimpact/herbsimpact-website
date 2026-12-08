@@ -46,7 +46,7 @@ Tunapokula vyakula vya aina yoyote tusisahau kanuni ya 80/20. Hii ni kanuni inay
 
 ## Pima BMI Yako Bure
 
-Kabla ya kuanza, fahamu uzito wako uko wapi. Tumia **[kikokotoo chetu cha bure cha BMI na uzito unaofaa](bmi-calculator-sw.html)** kupima Uwiano wa Uzito na Urefu wako (BMI) ndani ya sekunde chache. Weka urefu na uzito wako, na hesabu hufanyika kwenye kifaa chako pekee, hivyo unaweza kufuatilia maendeleo yako unapopunguza uzito.
+Kabla ya kuanza, fahamu uzito wako uko wapi. Tumia **[kikokotoo chetu cha bure cha BMI na uzito unaofaa](bmi-calculator-sw.html)** kupima Uwiano wa Uzito na Urefu wako (BMI) ndani ya sekunde chache. Weka urefu na uzito wako, na hesabu hufanyika kwenye kifaa chako pekee, hivyo unaweza kufuatilia maendeleo yako unapopunguza uzito. Kujua takriban mwili wako unatumia kalori (calories) ngapi kwa siku, tumia **[kikokotoo chetu cha bure cha mahitaji ya kalori](calorie-calculator-sw.html)**.
 
 ## Maswali Yanayoulizwa Mara kwa Mara
 

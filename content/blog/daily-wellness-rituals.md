@@ -30,7 +30,7 @@ To build daily rituals that truly last, it helps to think in four pillars: body,
 
 ### 1. Body Rituals: Nourish and Move
 
-- **Morning hydration ritual:** a glass of water with lemon or herbal tea as the first thing you consume each day.
+- **Morning hydration ritual:** a glass of water with lemon or herbal tea as the first thing you consume each day. Not sure how much to drink in a whole day? Our free [water intake calculator](water-intake-calculator.html) works it out in litres and glasses.
 - **Movement ritual:** a brief walk, stretch session, or simple exercise routine at a fixed time.
 - **Nourishment ritual:** one intentional meal per day where you slow down, chew properly, and avoid screens.
 

@@ -31,7 +31,7 @@ The encouraging part is that you do not need a dramatic transformation to see re
 
 ## Know Where You Stand
 
-A great first step is understanding your current Body Mass Index. Use our free **[BMI and healthy weight calculator](bmi-calculator.html)** to check your body mass status and see the healthy weight range for your height. If you are of African or Asian descent, also read **[why a "normal" BMI can hide risk](blog-33.html)**: health risks start at a lower BMI for many of us.
+A great first step is understanding your current Body Mass Index. Use our free **[BMI and healthy weight calculator](bmi-calculator.html)** to check your body mass status and see the healthy weight range for your height. If you are of African or Asian descent, also read **[why a "normal" BMI can hide risk](blog-33.html)**: health risks start at a lower BMI for many of us. Then use our free [calorie needs calculator](calorie-calculator.html) to see roughly how much energy your body uses in a day.
 
 ## Frequently Asked Questions
 

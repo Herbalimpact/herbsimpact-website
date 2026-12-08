@@ -31,7 +31,7 @@ Ili kujenga desturi za kila siku zinazodumu kwa kweli, husaidia kufikiria katika
 
 ### 1. Desturi za Mwili: Lisha na Sogea
 
-- **Desturi ya maji asubuhi:** glasi ya maji na limau au chai ya mimea tiba kama kitu cha kwanza unachokunywa kila siku.
+- **Desturi ya maji asubuhi:** glasi ya maji na limau au chai ya mimea tiba kama kitu cha kwanza unachokunywa kila siku. Huna uhakika unywe kiasi gani kwa siku nzima? [Kikokotoo chetu cha bure cha maji](water-intake-calculator-sw.html) kinakupa jibu kwa lita na kwa glasi.
 - **Desturi ya msogeo:** tembea kidogo, nyoosha mwili, au fanya mazoezi rahisi wakati maalum.
 - **Desturi ya lishe:** mlo mmoja wa makusudi kwa siku ambapo unapunguza mwendo, unatafuna vizuri, na kuepuka skrini.
 
