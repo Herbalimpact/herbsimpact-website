@@ -66,7 +66,7 @@ BMI cannot tell where your fat sits. Fat around the stomach (central fat) is lin
 1. **Check your BMI** with the [free calculator](bmi-calculator.html). It takes under a minute and nothing is stored.
 2. **Measure your waist** and compare it with half your height.
 3. **If your BMI is 23 or more, or your waist is more than half your height,** ask a health worker to check your **blood sugar and blood pressure**. Both can be high for years without any symptoms.
-4. **Start small.** Losing even 5% of your body weight can improve blood sugar and blood pressure. Our articles on the [calorie rule for losing weight](blog-20.html), [lowering blood pressure naturally](blog-29.html) and [choosing low-GI foods](blog-26.html) give practical first steps.
+4. **Start small.** Losing even 5% of your body weight can improve blood sugar and blood pressure. Our articles on the [calorie rule for losing weight](blog-20.html), [lowering blood pressure naturally](blog-29.html) and [choosing low-GI foods](blog-26.html) give practical first steps, and our free [calorie needs calculator](calorie-calculator.html) shows roughly how much energy your body uses in a day.
 
 ## Frequently Asked Questions
 

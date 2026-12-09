@@ -37,7 +37,7 @@ Mipango ile haikuhitajika.
 ## Tunajifunza nini?
 
 1. **Usikate tamaa mapema.** Hali inayoonekana haina matumaini leo inaweza kubadilika.
-2. **Kisukari kinahitaji kuangaliwa kwa ukaribu.** Kisukari kisipodhibitiwa hudhoofisha kinga ya mwili na huchelewesha kupona kwa vidonda.
+2. **Kisukari kinahitaji kuangaliwa kwa ukaribu.** Kisukari kisipodhibitiwa hudhoofisha kinga ya mwili na huchelewesha kupona kwa vidonda. Pima sukari yako mara kwa mara, na tumia [kibadilishaji (converter) chetu cha bure cha kipimo cha sukari](blood-sugar-converter-sw.html) kuelewa kipimo chako kina maana gani.
 3. **Tiba asili na hospitali vinaweza kwenda pamoja.** Kama una kisukari, endelea na dawa na vipimo vyako vya hospitali. Usiache dawa bila ushauri wa daktari wako.
 
 *Neno la uwazi: Huu ni uzoefu wa mgonjwa mmoja, kama ulivyosimuliwa na mumewe na kama ninavyoukumbuka. Kila mwili ni tofauti.*

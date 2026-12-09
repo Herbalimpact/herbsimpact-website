@@ -37,6 +37,12 @@ const PAGE_MAP = {
   // Calculator pages (calc-kit): one content file per language, shared template.
   'bmi-calculator.md': { template: 'calculator.html', output: 'bmi-calculator.html' },
   'bmi-calculator-sw.md': { template: 'calculator.html', output: 'bmi-calculator-sw.html' },
+  'blood-sugar-converter.md': { template: 'calculator.html', output: 'blood-sugar-converter.html' },
+  'blood-sugar-converter-sw.md': { template: 'calculator.html', output: 'blood-sugar-converter-sw.html' },
+  'water-intake-calculator.md': { template: 'calculator.html', output: 'water-intake-calculator.html' },
+  'water-intake-calculator-sw.md': { template: 'calculator.html', output: 'water-intake-calculator-sw.html' },
+  'calorie-calculator.md': { template: 'calculator.html', output: 'calorie-calculator.html' },
+  'calorie-calculator-sw.md': { template: 'calculator.html', output: 'calorie-calculator-sw.html' },
 };
 
 // English blog posts shown as cards on the Blog Index page, in display

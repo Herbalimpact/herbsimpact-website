@@ -31,7 +31,7 @@ Jambo la kutia moyo ni kwamba hauhitaji mabadiliko makubwa ili kuona faida halis
 
 ## Jua Unaposimama
 
-Hatua nzuri ya kwanza ni kuelewa Uwiano wako wa sasa wa Uzito na Urefu (BMI). Tumia **[kikokotoo chetu cha bure cha BMI na uzito unaofaa](bmi-calculator-sw.html)** ili kuangalia hali ya uzito wa mwili wako na kuona uzito unaofaa kwa urefu wako. Kama una asili ya Afrika au Asia, soma pia **[kwa nini BMI "ya kawaida" inaweza kuficha hatari](blog-33-sw.html)**: kwa wengi wetu, hatari za kiafya zinaanza kwenye BMI ndogo zaidi.
+Hatua nzuri ya kwanza ni kuelewa Uwiano wako wa sasa wa Uzito na Urefu (BMI). Tumia **[kikokotoo chetu cha bure cha BMI na uzito unaofaa](bmi-calculator-sw.html)** ili kuangalia hali ya uzito wa mwili wako na kuona uzito unaofaa kwa urefu wako. Kama una asili ya Afrika au Asia, soma pia **[kwa nini BMI "ya kawaida" inaweza kuficha hatari](blog-33-sw.html)**: kwa wengi wetu, hatari za kiafya zinaanza kwenye BMI ndogo zaidi. Kisha tumia [kikokotoo chetu cha bure cha kalori](calorie-calculator-sw.html) kuona takriban mwili wako unatumia nishati (energy) kiasi gani kwa siku.
 
 ## Maswali Yanayoulizwa Mara kwa Mara
 

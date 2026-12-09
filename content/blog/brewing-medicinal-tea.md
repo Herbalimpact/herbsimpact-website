@@ -105,4 +105,4 @@ The "perfect" medicinal herbal tea isn't just about one cup—it's about how you
 
 ## Bringing It All Together
 
-Brewing the perfect medicinal herbal tea is a rhythm, not a rigid rule. Choose herbs that match your intention, use the right method for their plant part, steep or simmer long enough, and drink them consistently. Over time, your herbal teas stop being "just hot drinks" and become a quiet daily practice of self care—supporting digestion, calming your nervous system, strengthening your immunity, and reconnecting you with the healing power of plants.
+Brewing the perfect medicinal herbal tea is a rhythm, not a rigid rule. Choose herbs that match your intention, use the right method for their plant part, steep or simmer long enough, and drink them consistently. Over time, your herbal teas stop being "just hot drinks" and become a quiet daily practice of self care—supporting digestion, calming your nervous system, strengthening your immunity, and reconnecting you with the healing power of plants. Herbal tea also counts towards the water you need each day: our free [water intake calculator](water-intake-calculator.html) shows how much that is for you.

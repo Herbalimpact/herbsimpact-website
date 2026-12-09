@@ -46,7 +46,7 @@ Whatever kind of food we eat, we should not forget the 80/20 rule. This rule say
 
 ## Check Your BMI for Free
 
-Before you start, find out where you stand. Use our **[free BMI and healthy weight calculator](bmi-calculator.html)** to check your Body Mass Index in seconds. Enter your height and weight and it is calculated privately in your browser, so you can track your progress as you lose weight.
+Before you start, find out where you stand. Use our **[free BMI and healthy weight calculator](bmi-calculator.html)** to check your Body Mass Index in seconds. Enter your height and weight and it is calculated privately in your browser, so you can track your progress as you lose weight. To see roughly how many calories your body uses in a day, try our free **[daily calorie needs calculator](calorie-calculator.html)**.
 
 ## Frequently Asked Questions
 

@@ -51,7 +51,7 @@ Here at Herbal Impact we recommend Haiiba C and P Support.
 
 We are confident in this remedy because we have used it for a very long time with success, and hundreds of people have benefited from it.
 
-You do not need to wait for symptoms to show up before you start taking action.
+You do not need to wait for symptoms to show up before you start taking action. A simple first step is to know your numbers: check your weight with our free [BMI calculator](bmi-calculator.html), and if you have had a sugar test, use the free [blood sugar converter](blood-sugar-converter.html) to see what the reading means.
 
 ## Frequently Asked Questions
 
