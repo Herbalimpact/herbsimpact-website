@@ -5,11 +5,11 @@ other_lang: en
 other_page: blood-sugar-converter.html
 other_lang_label: "🇬🇧 Read in English"
 og_locale: sw_TZ
-seo_title: "Kibadilishaji cha Kipimo cha Sukari: mmol/L kwenda mg/dL (Bure)"
+seo_title: "Kibadilishaji (converter) cha Kipimo cha Sukari: mmol/L kwenda mg/dL (Bure)"
 og_title: "Badilisha Kipimo cha Sukari ya Damu: mmol/L ↔ mg/dL, na Viwango vya Kawaida"
 seo_description: "Badilisha kipimo cha sukari ya damu kutoka mmol/L kwenda mg/dL au kinyume chake, uone kina maana gani: ukiwa hujala, baada ya kula au wakati wowote."
 og_image: /assets/uploads/og-blood-sugar-converter-sw.jpg
-app_name: "Kibadilishaji cha Kipimo cha Sukari ya Damu (mmol/L na mg/dL)"
+app_name: "Kibadilishaji (converter) cha Kipimo cha Sukari ya Damu (mmol/L na mg/dL)"
 app_category: HealthApplication
 calc_script: blood-sugar-converter.js
 eyebrow: "Zana ya afya ya bure"
@@ -69,7 +69,7 @@ explainer: |
       <li><strong>Kutoka mmol/L kwenda mg/dL:</strong> zidisha kwa 18 (kwa usahihi kamili 18.016)</li>
       <li><strong>Kutoka mg/dL kwenda mmol/L:</strong> gawanya kwa 18 (kwa usahihi kamili 18.016)</li>
     </ul>
-    <p>Namba 18 inatokana na uzito wa chembe moja ya glukosi (glucose molecule), ambao ni 180.16, ikibadilishwa kuendana na vipimo vya mashine. Ukihesabu kichwani bila kikokotoo, 18 inatosha. Kibadilishaji hiki kinatumia 18.016, ili majibu yake yalingane na namba zilizo kwenye miongozo ya madaktari (medical guidelines).</p>
+    <p>Namba 18 inatokana na uzito wa chembe moja ya glukosi (glucose molecule), ambao ni 180.16, ikibadilishwa kuendana na vipimo vya mashine. Ukihesabu kichwani bila kikokotoo, 18 inatosha. Kibadilishaji (converter) hiki kinatumia 18.016, ili majibu yake yalingane na namba zilizo kwenye miongozo ya madaktari (medical guidelines).</p>
     <h2>Mfano</h2>
     <p>Baraka anapima sukari asubuhi kabla ya kifungua kinywa. Mashine yake inaonyesha 6.2 mmol/L. Makala anayosoma inatumia mg/dL. Anazidisha 6.2 × 18 = <strong>karibu 112 mg/dL</strong>. Kwa kipimo cha asubuhi kabla ya kula, 5.6 hadi 6.9 mmol/L (100 hadi 125 mg/dL) iko juu ya kiwango cha kawaida. Hiki ni kiwango cha dalili za awali za kisukari (prediabetes). Hii haimaanishi kwamba ana kisukari. Ni sababu nzuri ya kumwona daktari, ambaye anaweza kumpangia kipimo cha maabara.</p>
     <h2>Viwango vya jumla vya kulinganisha</h2>
@@ -81,7 +81,7 @@ explainer: |
     </ul>
     <p>Kwa watu wazima wengi <strong>wenye kisukari</strong>, malengo (targets) ya kawaida ya ADA ni 4.4 hadi 7.2 mmol/L (80 hadi 130 mg/dL) kabla ya mlo, na chini ya 10.0 (180) saa 1 hadi 2 baada ya mlo. Chini ya 3.9 (70) ni sukari iliyoshuka (low blood sugar). Chini ya 3.0 (54) imeshuka sana na inahitaji hatua ya haraka.</p>
     <h2>Zana hii haiwezi kukuambia nini?</h2>
-    <p>Kipimo kimoja cha mashine ya nyumbani hakitoshi kusema una kisukari. Mashine zinaweza kukosea kidogo, na sukari hubadilika siku nzima kutokana na chakula, msongo wa mawazo (stress), ugonjwa na mazoezi. Daktari anagundua (diagnose) kisukari kwa vipimo vya maabara, mara nyingi vinarudiwa siku nyingine, au kwa kipimo cha HbA1c. Hiki ni kipimo cha damu kinachoonyesha wastani (average) wa sukari yako kwa karibu miezi mitatu. Tumia kibadilishaji hiki kuelewa namba zako, kisha zungumza na mtaalamu wa afya kuhusu namba hizo.</p>
+    <p>Kipimo kimoja cha mashine ya nyumbani hakitoshi kusema una kisukari. Mashine zinaweza kukosea kidogo, na sukari hubadilika siku nzima kutokana na chakula, msongo wa mawazo (stress), ugonjwa na mazoezi. Daktari anagundua (diagnose) kisukari kwa vipimo vya maabara, mara nyingi vinarudiwa siku nyingine, au kwa kipimo cha HbA1c. Hiki ni kipimo cha damu kinachoonyesha wastani (average) wa sukari yako kwa karibu miezi mitatu. Tumia kibadilishaji (converter) hiki kuelewa namba zako, kisha zungumza na mtaalamu wa afya kuhusu namba hizo.</p>
 faq_title: "Maswali yanayoulizwa mara kwa mara"
 faqs:
   - q: "Nabadilishaje mmol/L kwenda mg/dL?"
@@ -92,6 +92,6 @@ faqs:
     a: "Chini ya 3.9 mmol/L (70 mg/dL) ni sukari iliyoshuka, na chini ya 3.0 mmol/L (54 mg/dL) imeshuka sana. Wanaotumia dawa za kisukari hufundishwa kanuni ya 15-15: kula gramu 15 za sukari ya haraka, mfano nusu kikombe (karibu mililita 120) cha juisi au soda ya kawaida, subiri dakika 15, kisha pima tena. Mtu akichanganyikiwa, akizimia au akishindwa kumeza, tafuta msaada wa matibabu mara moja."
   - q: "Tanzania tunatumia kipimo gani?"
     a: "Hospitali, zahanati na mashine nyingi za kupimia sukari zinazouzwa Tanzania zinaonyesha mmol/L, kama Uingereza na Kenya. Baadhi ya mashine zilizonunuliwa nje, na tovuti nyingi za Marekani, zinatumia mg/dL. Angalia herufi ndogo zilizo pembeni ya namba kwenye skrini ya mashine yako."
-  - q: "Naweza kutumia kibadilishaji hiki kujua kama nina kisukari?"
+  - q: "Naweza kutumia kibadilishaji (converter) hiki kujua kama nina kisukari?"
     a: "Hapana. Kinabadilisha kipimo chako na kueleza viwango vya jumla, lakini hakiwezi kugundua kisukari. Kugundua kisukari kunahitaji vipimo vya maabara kwenye kituo cha afya, mara nyingi vinarudiwa, au kipimo cha HbA1c. Kama vipimo vyako mara nyingi viko juu ya kiwango cha kawaida, muone daktari."
 ---
