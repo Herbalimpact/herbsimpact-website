@@ -86,7 +86,7 @@ downloads:
     title: "The Metabolic Typing Test"
     description: "A free 10-minute self-assessment to find out whether your body leans towards the Protein, Carbohydrate or Mixed type, with a food guide for each type and a 14-day journal."
     file_url: "assets/uploads/metabolic-typing-test.pdf"
-    sw_title: "Kipimo cha Aina ya Umetaboli"
-    sw_description: "Jipime bure kwa dakika 10 ujue kama mwili wako unaelekea Aina ya Protini, Aina ya Wanga au Aina Mchanganyiko. Kuna pia mwongozo wa vyakula kwa kila aina na daftari la siku 14."
+    sw_title: "Kipimo cha Kutambua Aina ya Uchakataji wa Vyakula Unaopendelewa Zaidi na Mwili Wako"
+    sw_description: "Jipime bure kwa dakika 10 tu utambue iwapo uchakataji unaofanywa na mwili wako unaelekea zaidi kwenye vyakula vya protini, vyakula vya wanga, au mchanganyiko wa vyote viwili. Kuna pia mwongozo wa vyakula kwa kila aina na daftari la siku 14."
     sw_file_url: "assets/uploads/kipimo-cha-aina-ya-umetaboli.pdf"
 ---
