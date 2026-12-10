@@ -47,8 +47,8 @@ product: |
       <h3>Soma zaidi (si lazima)</h3>
       <p>Njia rahisi za kufanya kunywa maji kuwa tabia ya kila siku, na jinsi ya kutengeneza chai ya mimea tiba inayoongeza vinywaji vyako:</p>
       <ul>
-        <li><a href="blog-3-sw.html">Kujenga Desturi za Kila Siku kwa Afya ya Kudumu</a></li>
-        <li><a href="blog-2-sw.html">Jinsi ya Kutengeneza Chai Kamili ya Mimea tiba kwa Tiba</a></li>
+        <li><a href="blog-3-sw.html">Mazoea Madogo ya Kila Siku Yanayojenga Afya ya Kudumu</a></li>
+        <li><a href="blog-2-sw.html">Jinsi ya Kuandaa Chai ya Mimea Tiba Yenye Nguvu ya Kutibu</a></li>
       </ul>
       <p>Unaweza pia kupakua bure <a href="downloads.html">Mwongozo wa Bidhaa na Huduma za Herbal Impact</a>.</p>
 last_checked: "2026-12-08"
