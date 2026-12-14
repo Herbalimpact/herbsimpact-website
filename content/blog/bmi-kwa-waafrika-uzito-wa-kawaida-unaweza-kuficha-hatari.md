@@ -66,7 +66,7 @@ BMI haiwezi kukuambia mafuta yamekaa wapi mwilini. Mafuta ya tumboni (central fa
 1. **Pima BMI yako** kwa [kikokotoo cha bure](bmi-calculator-sw.html). Inachukua chini ya dakika moja, na hakuna kinachohifadhiwa.
 2. **Pima kiuno chako** na ukilinganishe na nusu ya urefu wako.
 3. **Kama BMI yako ni 23 au zaidi, au kiuno chako ni zaidi ya nusu ya urefu wako,** mwombe mtaalamu wa afya akupime **sukari ya damu na presha**. Vyote viwili vinaweza kuwa juu kwa miaka bila dalili yoyote.
-4. **Anza kidogo.** Kupunguza hata 5% ya uzito wako kunaweza kuboresha sukari ya damu na presha. Makala zetu kuhusu [kanuni ya kalori ya kupunguza uzito](blog-20-sw.html), [kushusha presha kwa njia asilia](blog-29-sw.html) na [vyakula bora kwa mgonjwa wa kisukari (GI)](blog-26-sw.html) zinakupa hatua za kuanzia. Pia [kikokotoo chetu cha bure cha kalori](calorie-calculator-sw.html) kinakuonyesha takriban mwili wako unatumia nishati (energy) kiasi gani kwa siku.
+4. **Anza kidogo.** Kupunguza hata 5% ya uzito wako kunaweza kuboresha sukari ya damu na presha. Makala zetu kuhusu [kanuni ya kalori ya kupunguza uzito](blog-20-sw.html), [kushusha presha kwa kubadili mtindo wa maisha](blog-29-sw.html) na [vyakula bora kwa mgonjwa wa kisukari (GI)](blog-26-sw.html) zinakupa hatua za kuanzia. Pia [kikokotoo chetu cha bure cha kalori](calorie-calculator-sw.html) kinakuonyesha takriban mwili wako unatumia nishati (energy) kiasi gani kwa siku.
 
 ## Maswali Yanayoulizwa Mara kwa Mara
 

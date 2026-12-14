@@ -38,7 +38,7 @@ Kanuni ni rahisi: milo yako mingi iwe ya vyakula vya GI ya chini, vya GI ya kati
 
 **Pili, namna ya kupika hubadilisha mambo.** Uji wa oti wa papo hapo una GI ya 79, lakini uji wa oti zilizobanwa ni takriban 55. Ndizi mbichi za kupika (GI takriban 37) ni rafiki zaidi kwa sukari kuliko ndizi zilizoiva sana.
 
-**Tatu, unachokula pamoja nacho ni muhimu kuliko unavyodhani.** Utafiti wa vyakula vya asili nchini Kenya ulionyesha kuwa wali mweupe peke yake una GI ya 77, lakini ukiliwa **pamoja na maharage** hushuka hadi 62. Ugali wa dona peke yake ulikuwa na GI ya 62, lakini ukiliwa na mboga ya majani ya kunde mlo mzima ulishuka hadi 45. Mboga, protini na nyuzilishe hupunguza kasi ya sukari kuingia kwenye damu.
+**Tatu, unachokula pamoja nacho ni muhimu kuliko unavyodhani.** Utafiti wa vyakula vya kienyeji nchini Kenya ulionyesha kuwa wali mweupe peke yake una GI ya 77, lakini ukiliwa **pamoja na maharage** hushuka hadi 62. Ugali wa dona peke yake ulikuwa na GI ya 62, lakini ukiliwa na mboga ya majani ya kunde mlo mzima ulishuka hadi 45. Mboga, protini na nyuzilishe hupunguza kasi ya sukari kuingia kwenye damu.
 
 ## Chakula Ninachokipendekeza Kila Siku
 

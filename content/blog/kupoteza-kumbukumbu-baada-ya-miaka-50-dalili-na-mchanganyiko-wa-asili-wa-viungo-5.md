@@ -1,5 +1,5 @@
 ---
-title: "Kupoteza Kumbukumbu Baada ya Miaka 50: Dalili za Hatari, Kinachosaidia Kweli, na Mchanganyiko wa Asili wa Viungo 5"
+title: "Kupoteza Kumbukumbu Baada ya Miaka 50: Dalili za Hatari, Kinachosaidia Kweli, na Mchanganyiko wa Mimea Tiba wa Viungo 5"
 seo_title: "Kupoteza Kumbukumbu Baada ya Miaka 50"
 category: AFYA YA UBONGO
 read_time: DAKIKA 7 ZA KUSOMA
@@ -11,7 +11,7 @@ description: "Kusahau baada ya miaka 50 ni kawaida, lakini baadhi ya dalili zina
 ---
 Unaingia chumbani na kusahau ulichokifuata. Jina unalolijua vizuri linakataa kuja. Unarudia hadithi na watoto wako wanatazamana. Baada ya miaka hamsini, nyakati kama hizi huwafanya wengi wajiulize swali lilelile kimoyomoyo: hili ni jambo la kawaida, au kuna tatizo?
 
-Makala hii inaeleza mabadiliko yapi ni sehemu ya kawaida ya uzee, yapi yanahitaji daktari, nini kinajulikana kuulinda ubongo, na mahali ambapo mchanganyiko wa asili wa vyakula, kama ule tunaouandaa, unaweza kuingia.
+Makala hii inaeleza mabadiliko yapi ni sehemu ya kawaida ya uzee, yapi yanahitaji daktari, nini kinajulikana kuulinda ubongo, na mahali ambapo mchanganyiko wa vyakula na mimea tiba, kama ule tunaouandaa sisi, unaweza kusaidia.
 
 ## Uzee wa Kawaida au Dalili ya Hatari?
 
@@ -53,7 +53,7 @@ Tabia zenye ushahidi wenye nguvu zaidi si za kusisimua, lakini hufanya kazi kwa 
 - Usivute sigara, na upunguze pombe.
 - Pima usikivu na macho yako.
 
-## Nafasi ya Vyakula vya Asili
+## Nafasi ya Vyakula na Mimea Tiba
 
 Kwa karne nyingi, jamii za Asia, Mashariki ya Kati na Afrika Mashariki zimetumia vyakula fulani vya kila siku kusaidia akili katika uzee. Utafiti wa kisasa umeanza kuvichunguza baadhi yake. Tafiti za maabara na za wanyama zimeripoti uwezo wa kupunguza uvimbe-joto na kupambana na sumu-oksidi, na tafiti chache ndogo kwa binadamu kuhusu kumbukumbu na umakini zimetia moyo. Ushahidi bado ni wa awali na unatofautiana.
 
