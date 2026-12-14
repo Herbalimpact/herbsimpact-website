@@ -24,6 +24,8 @@ A reading such as **128/82 mmHg** has two parts. The top number (systolic) is th
 
 Many guidelines, including the WHO's, diagnose hypertension from 140/90. Either way, lower is healthier, and the steps below help at every level.
 
+Not sure what your own numbers mean? Type them into our free **[blood pressure checker](blood-pressure-checker.html)** to see which range your reading falls in.
+
 ## 1. Cut Salt to Less Than One Teaspoon a Day
 
 Too much salt makes the body hold on to water, which raises the pressure in your blood vessels. The WHO recommends **less than 5 grams of salt a day**, about one level teaspoon from all sources. Most adults eat about twice that.

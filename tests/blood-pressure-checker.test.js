@@ -1,0 +1,20 @@
+// node tests/blood-pressure-checker.test.js
+const B=require('../assets/calc/blood-pressure-checker.js');
+let p=0,f=0;const is=(n,a,b)=>{if(a===b)p++;else{f++;console.log('FAIL',n,a,b)}};
+const c=(s,d)=>B.compute({sys1:s,dia1:d,sys2:null,dia2:null}).cat;
+[[119,79,'normal'],[120,79,'elevated'],[129,79,'elevated'],[130,79,'stage1'],[125,80,'stage1'],[139,89,'stage1'],[140,70,'stage2'],[120,90,'stage2'],[180,120,'stage2'],[181,100,'severe'],[150,121,'severe'],[89,59,'low'],[89,70,'low'],[100,59,'low'],[90,60,'normal'],[125,55,'elevated'],[85,82,'stage1']].forEach(([s,d,e])=>is(`${s}/${d}`,c(s,d),e));
+let r=B.compute({sys1:142,dia1:91,sys2:135,dia2:86});is('avg sys',r.sys,139);is('avg dia',r.dia,89);is('avg cat',r.cat,'stage1');is('who avg',r.whoHigh,false);
+r=B.compute({sys1:129,dia1:79,sys2:130,dia2:79});is('avg half up',r.sys,130);is('half cat',r.cat,'stage1');
+is('who 140',B.compute({sys1:140,dia1:85,sys2:null,dia2:null}).whoHigh,true);
+is('val ok',B.validate({sys1:120,dia1:80,sys2:null,dia2:null}).ok,true);
+is('val sys low',B.validate({sys1:50,dia1:40}).error,'sys');
+is('val sys NaN',B.validate({sys1:NaN,dia1:80}).error,'sys');
+is('val dia',B.validate({sys1:120,dia1:20}).error,'dia');
+is('val order',B.validate({sys1:80,dia1:120}).error,'order');
+is('val equal',B.validate({sys1:90,dia1:90}).error,'order');
+is('val pair',B.validate({sys1:120,dia1:80,sys2:118,dia2:null}).error,'pair');
+is('val pair2 field',B.validate({sys1:120,dia1:80,sys2:null,dia2:70}).field,'sys2');
+is('val 2nd bad',B.validate({sys1:120,dia1:80,sys2:400,dia2:70}).field,'sys2');
+is('val max',B.validate({sys1:300,dia1:200,sys2:null,dia2:null}).ok,true);
+is('big sw',B.big(B.compute({sys1:150,dia1:95,sys2:null,dia2:null}),'sw'),'Shinikizo la damu (presha) la juu: hatua ya 2 · 150/95');
+console.log(p,'pass',f,'fail');process.exit(f?1:0);

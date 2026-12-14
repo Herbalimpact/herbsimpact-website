@@ -31,7 +31,7 @@ Ili kujenga mazoea yanayodumu kweli, ni vizuri kufikiria maeneo manne: mwili, ak
 
 ### 1. Mwili: Ule Vizuri na Uushughulishe
 
-- **Maji asubuhi:** fanya glasi ya maji yenye limau, au kikombe cha chai ya mimea tiba, kuwa kinywaji chako cha kwanza kila siku. Hujui unahitaji maji kiasi gani kwa siku? [Kikokotoo chetu cha bure cha maji](water-intake-calculator-sw.html) kitakupa jibu kwa lita na kwa glasi.
+- **Maji asubuhi:** fanya glasi ya maji yenye limau, au kikombe cha chai ya mimea tiba, kuwa kinywaji chako cha kwanza kila siku. Hujui unahitaji maji kiasi gani kwa siku? [Kikokotoo (calculator) chetu cha bure cha maji](water-intake-calculator-sw.html) kitakupa jibu kwa lita na kwa glasi.
 - **Kuushughulisha mwili:** tembea kidogo, nyoosha viungo au fanya mazoezi mepesi kwa wakati maalumu kila siku.
 - **Kula kwa utulivu:** angalau mlo mmoja kwa siku, kula taratibu, tafuna vizuri na uweke simu au televisheni pembeni.
 

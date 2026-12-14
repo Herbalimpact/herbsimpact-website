@@ -21,7 +21,7 @@ BMI (Body Mass Index) ni kipimo kinacholinganisha uzito wako na urefu wako: **uz
 - **25 hadi 29.9:** uzito uliozidi (overweight)
 - **30 au zaidi:** unene uliokithiri (obesity)
 
-Unaweza kupima yako kwa sekunde chache kwa **[kikokotoo chetu cha bure cha BMI na uzito unaofaa](bmi-calculator-sw.html)**. Kinakuonyesha pia uzito unaofaa kwa urefu wako.
+Unaweza kupima yako kwa sekunde chache kwa **[kikokotoo (calculator) chetu cha bure cha BMI na uzito unaofaa](bmi-calculator-sw.html)**. Kinakuonyesha pia uzito unaofaa kwa urefu wako.
 
 ## Tafiti Zinasema: Hatari Ileile, BMI Ndogo Zaidi
 
@@ -42,7 +42,7 @@ Kwa sababu ya ushahidi kama huu, taasisi ya Uingereza inayotoa miongozo ya matib
 - **Uzito uliozidi (overweight):** BMI **23 hadi 27.4** (badala ya 25 hadi 29.9)
 - **Unene uliokithiri (obesity):** BMI **27.5 au zaidi** (badala ya 30)
 
-Kikokotoo chetu kinatumia makundi ya kawaida ya WHO. Lakini jibu lako likiangukia kati ya 23 na 25, au kati ya 27.5 na 30, kinakuonyesha ujumbe mfupi ili ujue uko kwenye eneo hili la "hatari iliyojificha".
+Kikokotoo (calculator) chetu kinatumia makundi ya kawaida ya WHO. Lakini jibu lako likiangukia kati ya 23 na 25, au kati ya 27.5 na 30, kinakuonyesha ujumbe mfupi ili ujue uko kwenye eneo hili la "hatari iliyojificha".
 
 ## Kwa Nini Hili ni Muhimu Tanzania?
 
@@ -61,12 +61,14 @@ BMI haiwezi kukuambia mafuta yamekaa wapi mwilini. Mafuta ya tumboni (central fa
 
 **Jinsi ya kupima kiuno (njia ya NHS):** papasa ubavuni utafute ubavu wa chini kabisa na juu ya mfupa wa nyonga. Tafuta katikati yake, karibu usawa wa kitovu. Zungusha utepe wa kupimia (tape measure) mwilini mahali hapo. Toa pumzi kawaida na usivute tumbo ndani. Kama urefu wako ni sentimita 170, kiuno chako kinatakiwa kiwe chini ya sentimita 85.
 
+Njia nyingine ya kusoma mafuta ya tumboni ni uwiano wa kiuno na nyonga (waist-to-hip ratio). [Kikokotoo (calculator) chetu cha bure cha uwiano wa kiuno na nyonga](waist-hip-ratio-calculator-sw.html) kinalinganisha chako na viwango vya WHO.
+
 ## Ufanye Nini na Jibu Lako?
 
-1. **Pima BMI yako** kwa [kikokotoo cha bure](bmi-calculator-sw.html). Inachukua chini ya dakika moja, na hakuna kinachohifadhiwa.
+1. **Pima BMI yako** kwa [kikokotoo (calculator) cha bure](bmi-calculator-sw.html). Inachukua chini ya dakika moja, na hakuna kinachohifadhiwa.
 2. **Pima kiuno chako** na ukilinganishe na nusu ya urefu wako.
 3. **Kama BMI yako ni 23 au zaidi, au kiuno chako ni zaidi ya nusu ya urefu wako,** mwombe mtaalamu wa afya akupime **sukari ya damu na presha**. Vyote viwili vinaweza kuwa juu kwa miaka bila dalili yoyote.
-4. **Anza kidogo.** Kupunguza hata 5% ya uzito wako kunaweza kuboresha sukari ya damu na presha. Makala zetu kuhusu [kanuni ya kalori ya kupunguza uzito](blog-20-sw.html), [kushusha presha kwa kubadili mtindo wa maisha](blog-29-sw.html) na [vyakula bora kwa mgonjwa wa kisukari (GI)](blog-26-sw.html) zinakupa hatua za kuanzia. Pia [kikokotoo chetu cha bure cha kalori](calorie-calculator-sw.html) kinakuonyesha takriban mwili wako unatumia nishati (energy) kiasi gani kwa siku.
+4. **Anza kidogo.** Kupunguza hata 5% ya uzito wako kunaweza kuboresha sukari ya damu na presha. Makala zetu kuhusu [kanuni ya kalori ya kupunguza uzito](blog-20-sw.html), [kushusha presha kwa kubadili mtindo wa maisha](blog-29-sw.html) na [vyakula bora kwa mgonjwa wa kisukari (GI)](blog-26-sw.html) zinakupa hatua za kuanzia. Pia [kikokotoo (calculator) chetu cha bure cha kalori](calorie-calculator-sw.html) kinakuonyesha takriban mwili wako unatumia nishati (energy) kiasi gani kwa siku.
 
 ## Maswali Yanayoulizwa Mara kwa Mara
 
