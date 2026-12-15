@@ -24,6 +24,8 @@ Kipimo kama **128/82 mmHg** kina sehemu mbili. Namba ya juu inaonyesha nguvu ya 
 
 WHO na nchi nyingi huanza kuhesabu presha ya kupanda kuanzia 140/90. Kwa vyovyote vile, presha ikiwa chini ndivyo bora, na hatua zifuatazo zinamsaidia kila mtu.
 
+Hujui namba zako zinamaanisha nini? Ziandike kwenye **[kipima (checker) chetu cha bure cha presha](blood-pressure-checker-sw.html)** uone kipimo chako kiko kundi gani.
+
 ## 1. Punguza Chumvi Isizidi Kijiko Kimoja Kidogo kwa Siku
 
 Chumvi nyingi humfanya mwili ushikilie maji mengi, na hii huongeza nguvu ya damu kwenye mishipa, yaani presha. WHO inapendekeza **chini ya gramu 5 za chumvi kwa siku**, yaani kijiko kimoja kidogo cha chai bapa, ukijumlisha chumvi iliyomo kwenye vyakula vyote vya siku nzima. Watu wazima wengi hula karibu mara mbili ya kiasi hicho.

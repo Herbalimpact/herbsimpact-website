@@ -31,7 +31,7 @@ Huhitaji mabadiliko makubwa ili kuona faida. Tafiti zinaonyesha kuwa kupunguza a
 
 ## Jua Uko Wapi Sasa
 
-Hatua nzuri ya kwanza ni kujua BMI yako, yaani uwiano wa uzito na urefu wako. Tumia **[kikokotoo chetu cha bure cha BMI na uzito unaofaa](bmi-calculator-sw.html)** kuangalia hali ya uzito wako na kuona uzito unaofaa kwa urefu wako. Kama una asili ya Afrika au Asia, soma pia **[kwa nini BMI "ya kawaida" inaweza kuficha hatari](blog-33-sw.html)**: kwa wengi wetu, hatari za kiafya zinaanza kwenye BMI ndogo zaidi. Kisha tumia [kikokotoo chetu cha bure cha kalori](calorie-calculator-sw.html) kuona takriban mwili wako unatumia nishati (energy) kiasi gani kwa siku.
+Hatua nzuri ya kwanza ni kujua BMI yako, yaani uwiano wa uzito na urefu wako. Tumia **[kikokotoo (calculator) chetu cha bure cha BMI na uzito unaofaa](bmi-calculator-sw.html)** kuangalia hali ya uzito wako na kuona uzito unaofaa kwa urefu wako. Kama una asili ya Afrika au Asia, soma pia **[kwa nini BMI "ya kawaida" inaweza kuficha hatari](blog-33-sw.html)**: kwa wengi wetu, hatari za kiafya zinaanza kwenye BMI ndogo zaidi. Kisha tumia [kikokotoo (calculator) chetu cha bure cha kalori](calorie-calculator-sw.html) kuona takriban mwili wako unatumia nishati (energy) kiasi gani kwa siku.
 
 ## Maswali Yanayoulizwa Mara kwa Mara
 
@@ -41,7 +41,7 @@ Hatua nzuri ya kwanza ni kujua BMI yako, yaani uwiano wa uzito na urefu wako. Tu
 
 **Nianze na hatua zipi?** Tembea au fanya mazoezi angalau dakika 30 siku nyingi za wiki, kula mboga, protini isiyo na mafuta mengi na nafaka zisizokobolewa, lala saa 7 hadi 9 usiku na dhibiti msongo wa mawazo.
 
-**Nitajuaje kama uzito wangu unafaa?** Pima BMI yako kwa [kikokotoo chetu cha bure cha BMI](bmi-calculator-sw.html), ambacho kinakuonyesha pia uzito unaofaa kwa urefu wako.
+**Nitajuaje kama uzito wangu unafaa?** Pima BMI yako kwa [kikokotoo (calculator) chetu cha bure cha BMI](bmi-calculator-sw.html), ambacho kinakuonyesha pia uzito unaofaa kwa urefu wako.
 
 ## Kwa Ufupi
 

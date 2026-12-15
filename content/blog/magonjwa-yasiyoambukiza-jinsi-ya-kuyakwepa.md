@@ -51,7 +51,7 @@ Sisi hapa Herbal Impact tunapendekeza matumizi ya dawa ya Haiiba C and P Support
 
 Tuna uhakika na dawa hii kwa sababu tumeitumia kwa muda mrefu sana kwa mafanikio, huku mamia ya watu wakinufaika nayo.
 
-Huhitaji kusubiri dalili zijitokeze hadharani ndipo uanze kuchukua hatua. Hatua rahisi ya kwanza ni kujua namba zako: pima uzito wako kwa [kikokotoo chetu cha bure cha BMI](bmi-calculator-sw.html), na kama umepima sukari, tumia [kibadilishaji (converter) cha bure cha kipimo cha sukari](blood-sugar-converter-sw.html) kuona kipimo hicho kina maana gani.
+Huhitaji kusubiri dalili zijitokeze hadharani ndipo uanze kuchukua hatua. Hatua rahisi ya kwanza ni kujua namba zako: pima uzito wako kwa [kikokotoo (calculator) chetu cha bure cha BMI](bmi-calculator-sw.html), na kama umepima sukari, tumia [kibadilishaji (converter) cha bure cha kipimo cha sukari](blood-sugar-converter-sw.html) kuona kipimo hicho kina maana gani. Unaweza pia kuangalia kipimo cha presha kwa [kipima (checker) cha presha](blood-pressure-checker-sw.html), na kupima mafuta ya tumboni kwa [kikokotoo (calculator) cha uwiano wa kiuno na nyonga](waist-hip-ratio-calculator-sw.html).
 
 ## Maswali Yanayoulizwa Mara kwa Mara
 

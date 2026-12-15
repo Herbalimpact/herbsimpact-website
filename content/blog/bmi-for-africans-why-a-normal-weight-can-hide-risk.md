@@ -61,6 +61,8 @@ BMI cannot tell where your fat sits. Fat around the stomach (central fat) is lin
 
 **How to measure your waist (NHS method):** feel for your lowest rib and the top of your hip bone on your side. Find the middle point between them, roughly level with your belly button. Wrap a tape measure around your body at that point, breathe out naturally and do not hold your stomach in. If you are 170 cm tall, a healthy waist is below 85 cm.
 
+Another way to read belly fat is the waist-to-hip ratio. Our free [waist-to-hip ratio calculator](waist-hip-ratio-calculator.html) compares yours with the WHO cut-offs.
+
 ## What to Do With Your Result
 
 1. **Check your BMI** with the [free calculator](bmi-calculator.html). It takes under a minute and nothing is stored.

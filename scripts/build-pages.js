@@ -43,6 +43,10 @@ const PAGE_MAP = {
   'water-intake-calculator-sw.md': { template: 'calculator.html', output: 'water-intake-calculator-sw.html' },
   'calorie-calculator.md': { template: 'calculator.html', output: 'calorie-calculator.html' },
   'calorie-calculator-sw.md': { template: 'calculator.html', output: 'calorie-calculator-sw.html' },
+  'blood-pressure-checker.md': { template: 'calculator.html', output: 'blood-pressure-checker.html' },
+  'blood-pressure-checker-sw.md': { template: 'calculator.html', output: 'blood-pressure-checker-sw.html' },
+  'waist-hip-ratio-calculator.md': { template: 'calculator.html', output: 'waist-hip-ratio-calculator.html' },
+  'waist-hip-ratio-calculator-sw.md': { template: 'calculator.html', output: 'waist-hip-ratio-calculator-sw.html' },
 };
 
 // English blog posts shown as cards on the Blog Index page, in display
