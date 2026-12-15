@@ -43,7 +43,7 @@ The danger of measles lies in its complications. WHO lists:
 - **Ear infections** that can lead to hearing loss
 - **Blindness**, especially in children lacking vitamin A
 - **Encephalitis** (swelling of the brain)
-- Miscarriage or premature birth when a pregnant woman is infected
+- Miscarriage or premature birth when a pregnant woman is infected (if you are expecting, our free [due date calculator](pregnancy-due-date-calculator.html) shows your weeks and clinic dates)
 
 Measles also weakens the immune system for months afterwards, leaving a child open to other infections. The children most at risk of dying are those under five, those who are **malnourished or short of vitamin A**, and those whose immunity is already weak.
 

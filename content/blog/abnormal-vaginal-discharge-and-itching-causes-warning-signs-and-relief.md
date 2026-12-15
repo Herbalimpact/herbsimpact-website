@@ -23,6 +23,8 @@ It's normal to notice more discharge:
 - during **pregnancy**, and
 - when you are **sexually aroused**.
 
+If you have missed a period and a test shows you are pregnant, our free [pregnancy due date calculator](pregnancy-due-date-calculator.html) shows how many weeks you are and when to start clinic.
+
 ## Signs Your Discharge Is Not Normal
 
 Sometimes discharge comes with signs that aren't normal:
