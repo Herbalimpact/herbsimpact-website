@@ -21,6 +21,8 @@ Sababu zifuatazo zinaweza kusababisha kuongezeka kwa majimaji yanayotoka kikeni:
 - **Ujauzito**; na
 - **Hamu ya kujamiiana**.
 
+Kama umekosa hedhi na kipimo kinaonyesha una mimba, [kikokotoo (calculator) chetu cha bure cha tarehe ya kujifungua (due date)](pregnancy-due-date-calculator-sw.html) kitakuonyesha mimba ina wiki ngapi na lini uanze kliniki.
+
 ## Dalili za Uchafu Usio wa Kawaida Ukeni
 
 Majimaji yanayotoka kikeni yanaweza wakati mwingine kuambatana na hali ambazo siyo za kawaida. Hali hizi ni:

@@ -55,6 +55,8 @@ The tea works best **alongside** hospital care, not instead of it.
 - **Do not cancel a planned operation** until a new scan and your doctor confirm the problem has cleared.
 - **Once you are pregnant,** keep drinking the tea. From our experience, continuing is an advantage, especially for mothers prone to miscarriage. Tell your antenatal clinic you are drinking it and keep every antenatal visit.
 
+Already pregnant? Our free **[pregnancy due date calculator](pregnancy-due-date-calculator.html)** shows your estimated due date, how many weeks you are today and the dates of your clinic visits.
+
 ## "But Aren't Herbs Bad for the Kidneys?"
 
 Some people fear herbal remedies, believing they damage the kidneys or other organs. We understand that fear. Our view, after more than 30 years in natural products research, is that edible plants are natural materials the body already knows as food. That is why Haiiba Timam Tea uses edible plants only. From our experience since 2012, women of all ages have used it safely. If you take other medicines, tell your doctor you are drinking it.

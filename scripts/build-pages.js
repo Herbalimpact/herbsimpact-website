@@ -47,6 +47,8 @@ const PAGE_MAP = {
   'blood-pressure-checker-sw.md': { template: 'calculator.html', output: 'blood-pressure-checker-sw.html' },
   'waist-hip-ratio-calculator.md': { template: 'calculator.html', output: 'waist-hip-ratio-calculator.html' },
   'waist-hip-ratio-calculator-sw.md': { template: 'calculator.html', output: 'waist-hip-ratio-calculator-sw.html' },
+  'pregnancy-due-date-calculator.md': { template: 'calculator.html', output: 'pregnancy-due-date-calculator.html' },
+  'pregnancy-due-date-calculator-sw.md': { template: 'calculator.html', output: 'pregnancy-due-date-calculator-sw.html' },
 };
 
 // English blog posts shown as cards on the Blog Index page, in display

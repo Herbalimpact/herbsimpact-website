@@ -43,7 +43,7 @@ Hatari kubwa ya surua iko kwenye madhara yanayoifuata. WHO inayataja kuwa ni:
 - **Maambukizi ya masikio** yanayoweza kusababisha uziwi
 - **Upofu**, hasa kwa watoto wenye upungufu wa vitamini A
 - **Kuvimba kwa ubongo**
-- Mimba kuharibika au mtoto kuzaliwa kabla ya wakati, iwapo mama mjamzito ataambukizwa
+- Mimba kuharibika au mtoto kuzaliwa kabla ya wakati, iwapo mama mjamzito ataambukizwa (kama una mimba, [kikokotoo (calculator) chetu cha bure cha tarehe ya kujifungua (due date)](pregnancy-due-date-calculator-sw.html) kinakuonyesha wiki zako na tarehe za kliniki)
 
 Zaidi ya hayo, surua hudhoofisha kinga ya mwili kwa miezi kadhaa baadaye, hivyo mtoto anakuwa rahisi kushambuliwa na magonjwa mengine. Walio hatarini zaidi kufariki ni watoto chini ya miaka mitano, watoto **wenye utapiamlo au upungufu wa vitamini A**, na wale ambao kinga zao tayari ni dhaifu.
 

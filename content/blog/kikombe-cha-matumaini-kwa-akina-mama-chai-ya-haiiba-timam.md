@@ -61,6 +61,8 @@ Chai hii hufanya kazi vizuri zaidi **sambamba na** matibabu ya hospitali, si bad
 - **Usiahirishe upasuaji uliopangwa** hadi kipimo kipya na daktari wako vithibitishe tatizo limeisha.
 - **Ukishapata ujauzito,** endelea kunywa chai. Kwa uzoefu wetu, kuendelea kuna faida, hasa kwa akina mama ambao mimba zao huharibika mara kwa mara. Mjulishe muuguzi au daktari wa kliniki ya mama na mtoto kuwa unaitumia, na usikose mahudhurio ya kliniki.
 
+Tayari una mimba? **[Kikokotoo (calculator) chetu cha bure cha tarehe ya kujifungua (due date)](pregnancy-due-date-calculator-sw.html)** kinakuonyesha utajifungua lini, mimba ina wiki ngapi leo, na tarehe za kwenda kliniki.
+
 ## "Lakini Dawa za Mimea tiba si Zinaharibu Figo?"
 
 Wapo wanaoziogopa tiba za mimea, wakiamini zinaharibu figo na viungo vingine. Tunawaelewa, kwani wengi hawajui kinachoendelea. Kwa mtazamo wetu, baada ya zaidi ya miaka 30 ya utafiti wa mazao ya asili, mimea inayoliwa ni malighafi asilia (organic materials) ambazo mwili unazifahamu kama chakula. Ndiyo sababu Chai ya Haiiba Timam inatumia mimea inayoliwa pekee. Kwa uzoefu wetu tangu 2012, akina mama wa rika zote wameitumia bila madhara. Kama unatumia dawa nyingine, mjulishe daktari wako.
