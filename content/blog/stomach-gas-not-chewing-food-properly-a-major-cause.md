@@ -8,7 +8,7 @@ cover_image_alt: A smiling young man holding a bowl of food, a reminder that eat
 swahili_link: blog-32-sw.html
 description: "Stomach gas is more than a nuisance. Learn how swallowing food you have not chewed well feeds gas-making gut bacteria, and the simple habit that prevents it."
 ---
-When gas builds up in the intestines, stomach gas is not only a nuisance; at times it can even cause pain in other parts of the body, or even threaten life.
+Stomach gas is not only a nuisance: when gas builds up in the intestines, it can at times cause pain in other parts of the body, or even threaten life.
 
 ![A smiling young man holding a bowl of food, a reminder that chewing well helps prevent stomach gas](/assets/uploads/stomach-gas-chew-food-slowly-gesi-tumboni.jpg "Eating slowly and chewing well gives your stomach a head start. Photo: Mikhail Nilov / Pexels")
 
