@@ -52,4 +52,4 @@ AU
 
 Tutembelee: mtaa wa Mosque, Kitumbini, Dar es Salaam (mkabala na msikiti wa Sunni).
 
-*Herbal Impact ni kliniki ya tiba asili na tiba mbadala iliyosajiliwa na Baraza la Tiba Asili na Tiba Mbadala Tanzania. Kama uko kwenye matibabu ya hospitali, endelea nayo na mjulishe daktari wako kuhusu dawa za mimea tiba unazotumia.*
+*Herbal Impact ni kliniki ya mimea tiba iliyosajiliwa na Baraza la Tiba Asili na Tiba Mbadala Tanzania. Kama uko kwenye matibabu ya hospitali, endelea nayo na mjulishe daktari wako kuhusu dawa za mimea tiba unazotumia.*
