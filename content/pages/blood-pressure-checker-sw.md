@@ -55,7 +55,7 @@ explainer: |
       <li><strong>Juu, hatua ya 2:</strong> 140 au zaidi, au 90 au zaidi.</li>
       <li><strong>Juu sana (severe):</strong> zaidi ya 180, au zaidi ya 120.</li>
     </ul>
-    <p>Shirika la Afya Duniani (WHO), na huduma nyingi za afya Afrika, husema mtu ana presha ya juu akiwa na <strong>140/90 au zaidi kwa siku mbili tofauti</strong>. Kipima hiki kinaonyesha kanuni hii pia. Presha ya chini kwa kawaida ni kipimo chini ya 90/60.</p>
+    <p>Shirika la Afya Duniani (WHO), na huduma nyingi za afya Afrika, husema mtu ana presha ya juu akiwa na <strong>140/90 au zaidi kwa siku mbili tofauti</strong>. Kipima (checker) hiki kinaonyesha kanuni hii pia. Presha ya chini kwa kawaida ni kipimo chini ya 90/60.</p>
     <h2>Mfano</h2>
     <p>Hamisi ana miaka 52. Kipimo chake cha kwanza ni 148/94. Anapumzika dakika mbili na kupima tena: 142/90. Wastani (average) ni <strong>145/92</strong>. Hiyo iko kwenye <strong>hatua ya 2</strong>, na juu ya mstari wa WHO wa 140/90. Anajisikia vizuri, lakini presha ya juu mara nyingi haina dalili. Anapaswa kupima tena siku nyingine na kumwona mtaalamu wa afya mapema.</p>
     <h2>Jinsi ya kupata kipimo sahihi</h2>
@@ -72,7 +72,7 @@ faqs:
   - q: "Je, 140/90 ni presha ya juu?"
     a: "Ndiyo. 140/90 au zaidi ni presha ya juu hatua ya 2 kwa makundi ya Chama cha Moyo cha Marekani, na WHO husema ni presha ya juu vipimo vya siku mbili tofauti vikiwa 140/90 au zaidi."
   - q: "Namba ipi ni muhimu zaidi, ya juu au ya chini?"
-    a: "Zote mbili ni muhimu. Kipima hiki kinatumia namba inayokuweka kwenye kundi la juu zaidi. Baada ya miaka 50 hivi, namba ya juu huwa inapanda zaidi na ni ishara kubwa ya hatari ya moyo na kiharusi."
+    a: "Zote mbili ni muhimu. Kipima (checker) hiki kinatumia namba inayokuweka kwenye kundi la juu zaidi. Baada ya miaka 50 hivi, namba ya juu huwa inapanda zaidi na ni ishara kubwa ya hatari ya moyo na kiharusi."
   - q: "Presha inakuwa dharura lini?"
     a: "Kipimo zaidi ya 180/120 kiko juu sana. Pumzika na pima tena. Kama kinabaki juu hivyo, muone mtaalamu wa afya siku hiyo hiyo. Kama pia una maumivu ya kifua, kichwa kinauma sana, unashindwa kupumua, unachanganyikiwa, upande mmoja umelegea au unashindwa kuona au kuongea, tafuta msaada wa dharura mara moja."
   - q: "Naweza kuacha dawa kipimo kikiwa kawaida?"
