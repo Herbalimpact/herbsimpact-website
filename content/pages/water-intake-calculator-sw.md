@@ -5,11 +5,11 @@ other_lang: en
 other_page: water-intake-calculator.html
 other_lang_label: "🇬🇧 Read in English"
 og_locale: sw_TZ
-seo_title: "Kikokotoo cha Maji: Ninywe Maji Kiasi Gani kwa Siku? (Bure)"
+seo_title: "Kikokotoo (calculator) cha Maji: Ninywe Kiasi Gani kwa Siku?"
 og_title: "Ninywe Maji Kiasi Gani kwa Siku? Lita na Glasi kwa Kila Mtu"
 seo_description: "Jua unahitaji maji kiasi gani kila siku, kwa lita na kwa glasi: kwa watu wazima, watoto, mama mjamzito na anayenyonyesha, pamoja na ziada ukitoa jasho."
 og_image: /assets/uploads/og-water-intake-calculator-sw.jpg
-app_name: "Kikokotoo cha Maji ya Kunywa kwa Siku"
+app_name: "Kikokotoo (calculator) cha Maji ya Kunywa kwa Siku"
 app_category: HealthApplication
 calc_script: water-intake-calculator.js
 eyebrow: "Zana ya afya ya bure"
@@ -73,9 +73,9 @@ explainer: |
     </ul>
     <p>"Maji yote" ni maji ya vinywaji <em>na</em> maji yaliyomo kwenye chakula. Chakula kama matunda, mboga, uji, wali na supu kinatoa karibu sehemu moja ya tano (20%). Kwa hiyo kikokotoo (calculator) kinachukua karibu 80% ya maji yote kama kiasi cha kunywa.</p>
     <h2>Mfano</h2>
-    <p>Amina ni mwalimu wa miaka 32 jijini Dar es Salaam. Anahitaji lita 2.0 kwa siku. Karibu lita 0.4 zinatoka kwenye chakula chake. Kwa hiyo anahitaji karibu <strong>lita 1.6 kutoka vinywaji: kama glasi 6</strong> za ml 250. Jumamosi anacheza mpira wa pete (netball) kwa saa moja. Kikokotoo kinaongeza lita 0.5 kwa saa hiyo. Kwa hiyo siku hiyo anywe karibu <strong>lita 2.1, yaani glasi 8</strong>.</p>
+    <p>Amina ni mwalimu wa miaka 32 jijini Dar es Salaam. Anahitaji lita 2.0 kwa siku. Karibu lita 0.4 zinatoka kwenye chakula chake. Kwa hiyo anahitaji karibu <strong>lita 1.6 kutoka vinywaji: kama glasi 6</strong> za ml 250. Jumamosi anacheza mpira wa pete (netball) kwa saa moja. Kikokotoo (calculator) kinaongeza lita 0.5 kwa saa hiyo. Kwa hiyo siku hiyo anywe karibu <strong>lita 2.1, yaani glasi 8</strong>.</p>
     <h2>Kwa nini jasho na joto vinabadilisha jibu</h2>
-    <p>Kiasi kilichotajwa juu ni kwa hali ya hewa ya wastani na shughuli za wastani. Ukitoa jasho, unapoteza maji zaidi. Tafiti kwa watu wanaofanya mazoezi zinaonyesha mtu mzima anaweza kupoteza kuanzia nusu lita hadi lita 4 za jasho kwa saa moja. Kikokotoo kinaongeza kwa tahadhari lita 0.5 kwa kila saa ya kazi au mazoezi ya kutoa jasho. Ukitoa jasho jingi, au siku ina joto kali sana, unaweza kuhitaji zaidi. Njia mbili rahisi za kujipima:</p>
+    <p>Kiasi kilichotajwa juu ni kwa hali ya hewa ya wastani na shughuli za wastani. Ukitoa jasho, unapoteza maji zaidi. Tafiti kwa watu wanaofanya mazoezi zinaonyesha mtu mzima anaweza kupoteza kuanzia nusu lita hadi lita 4 za jasho kwa saa moja. Kikokotoo (calculator) kinaongeza kwa tahadhari lita 0.5 kwa kila saa ya kazi au mazoezi ya kutoa jasho. Ukitoa jasho jingi, au siku ina joto kali sana, unaweza kuhitaji zaidi. Njia mbili rahisi za kujipima:</p>
     <ul>
       <li><strong>Kiu:</strong> kunywa ukihisi kiu. Usisubiri mpaka kiu iwe kali.</li>
       <li><strong>Rangi ya mkojo:</strong> mkojo wa njano hafifu (pale yellow) kwa kawaida unaonyesha unakunywa maji ya kutosha. Mkojo wa njano iliyokolea (dark yellow) unaonyesha unahitaji maji zaidi.</li>

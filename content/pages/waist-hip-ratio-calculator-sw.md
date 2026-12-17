@@ -43,7 +43,7 @@ explainer: |
     <h2>Kwa nini kiuno chako ni muhimu</h2>
     <p>Watu wawili wanaweza kuwa na uzito mmoja lakini mafuta yao yakakaa sehemu tofauti. Mafuta yanayokaa ndani kuzunguka tumbo ndiyo yanayohusishwa zaidi na kisukari aina ya 2, presha ya juu na magonjwa ya moyo. BMI haioni mafuta yamekaa wapi. Vipimo vya kiuno na nyonga vinaona.</p>
     <h2>Kikokotoo (calculator) hiki kinafanyaje kazi</h2>
-    <p>Uwiano wa kiuno na nyonga (waist-to-hip ratio) = kiuno ÷ nyonga. Kikokotoo kinalinganisha uwiano wako na viwango vya ripoti ya wataalamu wa Shirika la Afya Duniani (WHO). Pia kinaangalia ukubwa wa kiuno peke yake.</p>
+    <p>Uwiano wa kiuno na nyonga (waist-to-hip ratio) = kiuno ÷ nyonga. Kikokotoo (calculator) kinalinganisha uwiano wako na viwango vya ripoti ya wataalamu wa Shirika la Afya Duniani (WHO). Pia kinaangalia ukubwa wa kiuno peke yake.</p>
     <ul>
       <li><strong>Uwiano:</strong> 0.90 au zaidi kwa wanaume, au 0.85 au zaidi kwa wanawake, ni hatari <strong>iliyoongezeka sana</strong> ya matatizo kama kisukari na magonjwa ya moyo.</li>
       <li><strong>Kiuno peke yake, wanaume:</strong> zaidi ya sentimita 94 ni hatari iliyoongezeka; zaidi ya sentimita 102 ni hatari iliyoongezeka sana.</li>

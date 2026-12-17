@@ -5,7 +5,7 @@ other_lang: en
 other_page: blood-sugar-converter.html
 other_lang_label: "🇬🇧 Read in English"
 og_locale: sw_TZ
-seo_title: "Kibadilishaji (converter) cha Kipimo cha Sukari: mmol/L kwenda mg/dL (Bure)"
+seo_title: "Kibadilishaji (converter) cha Sukari: mmol/L kwenda mg/dL"
 og_title: "Badilisha Kipimo cha Sukari ya Damu: mmol/L ↔ mg/dL, na Viwango vya Kawaida"
 seo_description: "Badilisha kipimo cha sukari ya damu kutoka mmol/L kwenda mg/dL au kinyume chake, uone kina maana gani: ukiwa hujala, baada ya kula au wakati wowote."
 og_image: /assets/uploads/og-blood-sugar-converter-sw.jpg
@@ -69,7 +69,7 @@ explainer: |
       <li><strong>Kutoka mmol/L kwenda mg/dL:</strong> zidisha kwa 18 (kwa usahihi kamili 18.016)</li>
       <li><strong>Kutoka mg/dL kwenda mmol/L:</strong> gawanya kwa 18 (kwa usahihi kamili 18.016)</li>
     </ul>
-    <p>Namba 18 inatokana na uzito wa chembe moja ya glukosi (glucose molecule), ambao ni 180.16, ikibadilishwa kuendana na vipimo vya mashine. Ukihesabu kichwani bila kikokotoo, 18 inatosha. Kibadilishaji (converter) hiki kinatumia 18.016, ili majibu yake yalingane na namba zilizo kwenye miongozo ya madaktari (medical guidelines).</p>
+    <p>Namba 18 inatokana na uzito wa chembe moja ya glukosi (glucose molecule), ambao ni 180.16, ikibadilishwa kuendana na vipimo vya mashine. Ukihesabu kichwani bila kikokotoo (calculator), 18 inatosha. Kibadilishaji (converter) hiki kinatumia 18.016, ili majibu yake yalingane na namba zilizo kwenye miongozo ya madaktari (medical guidelines).</p>
     <h2>Mfano</h2>
     <p>Baraka anapima sukari asubuhi kabla ya kifungua kinywa. Mashine yake inaonyesha 6.2 mmol/L. Makala anayosoma inatumia mg/dL. Anazidisha 6.2 × 18 = <strong>karibu 112 mg/dL</strong>. Kwa kipimo cha asubuhi kabla ya kula, 5.6 hadi 6.9 mmol/L (100 hadi 125 mg/dL) iko juu ya kiwango cha kawaida. Hiki ni kiwango cha dalili za awali za kisukari (prediabetes). Hii haimaanishi kwamba ana kisukari. Ni sababu nzuri ya kumwona daktari, ambaye anaweza kumpangia kipimo cha maabara.</p>
     <h2>Viwango vya jumla vya kulinganisha</h2>
