@@ -39,8 +39,8 @@ result_title: "Your reading in mg/dL"
 share_label: "Share on WhatsApp"
 email_title: "Email me my results"
 email_placeholder: "Your email address"
-email_button: "Send"
-email_note: "We will also send you occasional free health tips. Unsubscribe any time."
+email_button: "Email my results"
+email_note: "Your email app will open with your results filled in, addressed to you: just press Send. Your address (not your results) also joins our free health tips list. Unsubscribe any time."
 disclaimer: "This tool gives general information only. It is not a diagnosis and does not replace a doctor. A home meter reading cannot tell you whether you have diabetes: only a doctor can, using lab tests. If you have diabetes, follow the targets your own doctor gave you. If you feel very unwell, confused or faint, get medical help at once."
 product: |
       <h3>Further reading (optional)</h3>

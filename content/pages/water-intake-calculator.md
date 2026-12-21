@@ -40,8 +40,8 @@ result_title: "Water to drink each day"
 share_label: "Share on WhatsApp"
 email_title: "Email me my results"
 email_placeholder: "Your email address"
-email_button: "Send"
-email_note: "We will also send you occasional free health tips. Unsubscribe any time."
+email_button: "Email my results"
+email_note: "Your email app will open with your results filled in, addressed to you: just press Send. Your address (not your results) also joins our free health tips list. Unsubscribe any time."
 disclaimer: "This tool gives general information only. It is not medical advice and does not replace a doctor. If a doctor has told you to limit fluids (for example because of kidney or heart disease), follow your doctor's advice, not this tool. Signs of serious dehydration, such as dizziness, confusion, very little urine or a child who is unusually sleepy, need medical help at once."
 product: |
       <h3>Further reading (optional)</h3>

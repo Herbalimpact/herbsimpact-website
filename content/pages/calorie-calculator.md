@@ -38,8 +38,8 @@ result_title: "Calories a day to keep your weight steady"
 share_label: "Share on WhatsApp"
 email_title: "Email me my results"
 email_placeholder: "Your email address"
-email_button: "Send"
-email_note: "We will also send you occasional free health tips. Unsubscribe any time."
+email_button: "Email my results"
+email_note: "Your email app will open with your results filled in, addressed to you: just press Send. Your address (not your results) also joins our free health tips list. Unsubscribe any time."
 disclaimer: "This tool gives a general estimate only. It is not a diagnosis, a diet plan or medical advice. It is not for children, pregnant or breastfeeding women, or people who are ill. Do not cut your food sharply on your own: if you want to lose or gain weight, or you have diabetes, kidney disease, heart disease or an eating problem, talk to a doctor or nutritionist first."
 product: |
       <h3>Further reading (optional)</h3>
