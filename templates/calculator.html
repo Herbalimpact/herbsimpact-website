@@ -81,12 +81,12 @@
       <div class="ck-btns"><a class="ck-btn ck-wa" data-ck-share href="#">{{share_label}}</a></div>
     </div>
 
-    <!-- "Email me my results": hidden until a Brevo form URL goes in data-ck-email-action (plan row 18) -->
-    <div class="ck-email" data-ck-email data-ck-email-action="" hidden>
+    <!-- "Email me my results": opens the visitor's email app; the address joins Brevo list #3 -->
+    <div class="ck-email" data-ck-email data-ck-email-action="https://3333f3b8.sibforms.com/serve/MUIFAFoKnJLz-YB5MKEbMUc4M6rzSATL1OJMxBYypOCzICZZQKIYg6HdqOuT3R44o8Rape7N-Zwq9hM3w2phLTK6L8eeIiZPd3-YG7mMNFWb2RLM0shqgtui_Ezo-ePBP0mVMPajlYci_KeGngxEo8FAtvLTbJ7A2TVuklbB-5IIqfJ1nA6K8uUzAwSbjBNBHvT3Do9eU88pZuMijA==" hidden>
       <h3>{{email_title}}</h3>
       <form method="post" target="_blank">
-        <input type="email" name="EMAIL" placeholder="{{email_placeholder}}" autocomplete="email" required>
-        <input type="hidden" name="RESULTS" value="">
+        <input type="email" name="EMAIL" placeholder="{{email_placeholder}}" aria-label="{{email_placeholder}}" autocomplete="email" required>
+        <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;">
         <button class="ck-btn" type="submit">{{email_button}}</button>
       </form>
       <p class="ck-email-msg" role="status"></p>
