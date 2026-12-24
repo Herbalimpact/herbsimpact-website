@@ -5,7 +5,7 @@ other_lang: sw
 other_page: water-intake-calculator-sw.html
 other_lang_label: "🇹🇿 Soma kwa Kiswahili"
 og_locale: en_GB
-seo_title: "Water Intake Calculator: How Much Water Should I Drink a Day?"
+seo_title: "Water Intake Calculator: How Much Water to Drink a Day?"
 og_title: "Free Water Intake Calculator: Litres and Glasses a Day"
 seo_description: "Find out how much water you need each day, in litres and glasses, for adults, children, pregnancy and breastfeeding, plus extra for sweaty work or exercise."
 og_image: /assets/uploads/og-water-intake-calculator.jpg
